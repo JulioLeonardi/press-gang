@@ -20908,11 +20908,6 @@
       "first_seen": "2026-09-10T18:03:23.438210+00:00",
       "title": "System Validation Engineer"
     },
-    "9834d677563f818e": {
-      "company": "Rambus",
-      "first_seen": "2026-08-31T03:25:45.070362+00:00",
-      "title": "Design Engineer New Grad - Digital"
-    },
     "9847f82ad98e8c0d": {
       "ats_key": "ashby:6b9a508b-359f-43c1-aa83-cabf55c3e03e",
       "company": "Applied Intuition",
@@ -22353,6 +22348,11 @@
       "company": "HOLENEK INGENIERIE",
       "first_seen": "2026-09-12T13:50:34.116563+00:00",
       "title": "Chef de projet SAP FI/CO (H/F)"
+    },
+    "a21e425ea79eba49": {
+      "company": "Booz Allen Hamilton",
+      "first_seen": "2026-11-29T09:48:00.483883+00:00",
+      "title": "New Grad 2027: Data Scientist"
     },
     "a22d8e29e156c338": {
       "company": "Dougs",
@@ -34965,6 +34965,11 @@
       "company": "AdvanThink (ISoft)",
       "first_seen": "2026-09-04T14:45:17.696237+00:00",
       "title": "Solution Engineer H/F"
+    },
+    "fca7e8fade09cbaa": {
+      "company": "Booz Allen Hamilton",
+      "first_seen": "2026-11-29T09:48:00.483883+00:00",
+      "title": "New Grad 2027: ML Engineer"
     },
     "fcbaf49305f786c2": {
       "company": "Licorne Society",
