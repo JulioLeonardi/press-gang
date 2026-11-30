@@ -2523,11 +2523,6 @@
       "first_seen": "2026-09-04T14:45:17.696237+00:00",
       "title": "Consultant(e) SAP Finance RE-FX H/F"
     },
-    "122ffc5607c0c768": {
-      "company": "Keysight Technologies",
-      "first_seen": "2026-09-01T01:36:14.974477+00:00",
-      "title": "Machine Learning Engineer"
-    },
     "1235361e1c40e8ce": {
       "company": "Sierra Space",
       "first_seen": "2026-11-13T04:56:20.202458+00:00",
@@ -2678,11 +2673,6 @@
       "company": "Groupe BPCE",
       "first_seen": "2026-10-30T13:48:03.984357+00:00",
       "title": "Analyste équipement informatique et téléphonie F/H"
-    },
-    "1369e7b3c9b59e7a": {
-      "company": "Marsh",
-      "first_seen": "2026-09-01T07:11:59.514123+00:00",
-      "title": "Research Associate"
     },
     "136efea6846b831f": {
       "company": "Adyen",
@@ -6583,11 +6573,6 @@
       "first_seen": "2026-09-27T12:42:23.504397+00:00",
       "title": "Développeur/se Logiciel C++ - Défense & Sécurité - Aix en Provence"
     },
-    "306c59865a7694ff": {
-      "company": "Deloitte",
-      "first_seen": "2026-09-01T01:36:14.974477+00:00",
-      "title": "M&A Analyst - M&A Business - Analytics"
-    },
     "3087cca9d17b3267": {
       "company": "Artelys",
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
@@ -8664,11 +8649,6 @@
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
       "title": "Machine Learning Engineer Graduate - Lead Ads"
     },
-    "3f3c7b122a66207d": {
-      "company": "Intel",
-      "first_seen": "2026-09-01T01:36:14.974477+00:00",
-      "title": "GPU Design Verification Engineer"
-    },
     "3f46d86e7de0668a": {
       "company": "OVHcloud",
       "first_seen": "2026-10-01T17:15:27.331879+00:00",
@@ -9766,11 +9746,6 @@
       "company": "Paccar",
       "first_seen": "2026-09-04T18:03:06.768808+00:00",
       "title": "Aftermarket Purchasing Data Analyst"
-    },
-    "46f4500b9d696430": {
-      "company": "IXL Learning",
-      "first_seen": "2026-09-01T07:11:59.514123+00:00",
-      "title": "Software Engineer New Grad"
     },
     "47004b022cfd4dab": {
       "company": "KLA",
@@ -12049,11 +12024,6 @@
       "first_seen": "2026-10-29T15:05:02.806317+00:00",
       "title": "System Software Engineer - Distributed Computing"
     },
-    "5762f1330e993a93": {
-      "company": "Travelers",
-      "first_seen": "2026-09-01T07:11:59.514123+00:00",
-      "title": "Engineering Development Program - Data Engineering"
-    },
     "57699bdd12510253": {
       "company": "Arundo Re",
       "first_seen": "2026-11-17T19:35:09.130213+00:00",
@@ -13788,6 +13758,11 @@
       "first_seen": "2026-11-28T12:40:56.266103+00:00",
       "title": "Site Reliability Engineer - SRE"
     },
+    "64e66a6452cb2d73": {
+      "company": "Micron Technology",
+      "first_seen": "2026-11-30T10:59:08.142973+00:00",
+      "title": "Product Applications Engineer New Grad"
+    },
     "64ea9a039765b798": {
       "company": "Cloudity",
       "first_seen": "2026-10-08T17:11:13.730521+00:00",
@@ -15157,6 +15132,12 @@
       "company": "Charles Schwab",
       "first_seen": "2026-09-25T23:46:55.772009+00:00",
       "title": "Associate Software Development Engineer"
+    },
+    "6e3628730d3b469e": {
+      "ats_key": "ashby:db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+      "company": "Perplexity AI",
+      "first_seen": "2026-11-30T10:59:08.142973+00:00",
+      "title": "Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives"
     },
     "6e4a6fbfc0227d6c": {
       "company": "Chevron",
@@ -20419,11 +20400,6 @@
       "first_seen": "2026-11-01T21:39:19.541506+00:00",
       "title": "Chef(fe) / Directeur(rice) de projet IT - Montpellier"
     },
-    "96144949509f563a": {
-      "company": "NVIDIA",
-      "first_seen": "2026-09-01T01:36:14.974477+00:00",
-      "title": "ASIC Floorplan Design Engineer New Grad"
-    },
     "961dc9f3900790d1": {
       "company": "OVHcloud",
       "first_seen": "2026-10-08T17:11:13.730521+00:00",
@@ -21616,11 +21592,6 @@
       "first_seen": "2026-09-23T13:19:37.655268+00:00",
       "title": "CDI - Concepteur / Développeur simulateur temps-réel (F/H)"
     },
-    "9eb2743d1fa7ed53": {
-      "company": "Travelers",
-      "first_seen": "2026-09-01T07:11:59.514123+00:00",
-      "title": "Engineering Development Program - Software Engineering"
-    },
     "9ecd8f846bdff7eb": {
       "company": "Fidelity Investments",
       "first_seen": "2026-11-13T12:51:49.715485+00:00",
@@ -21811,11 +21782,6 @@
       "company": "NEXTON",
       "first_seen": "2026-10-24T14:14:03.842877+00:00",
       "title": "Product Engineer H/F"
-    },
-    "a014e8c04002a65f": {
-      "company": "NVIDIA",
-      "first_seen": "2026-09-01T01:36:14.974477+00:00",
-      "title": "AI Developer Technology Engineer New Grad - AI"
     },
     "a0157370237aa451": {
       "company": "Garmin",
@@ -24647,6 +24613,11 @@
       "first_seen": "2026-09-03T16:54:32.660528+00:00",
       "title": "Product Planning Program Manager"
     },
+    "b3706e64d0148d50": {
+      "company": "LexisNexis Risk Solutions",
+      "first_seen": "2026-11-30T10:59:08.142973+00:00",
+      "title": "Software Engineer New Grad - Risk Solutions Technology Graduate Program"
+    },
     "b3718dae55e8cc8e": {
       "company": "GazelEnergie",
       "first_seen": "2026-10-16T15:10:32.005909+00:00",
@@ -25319,11 +25290,6 @@
       "company": "Adone Conseil",
       "first_seen": "2026-10-07T17:12:55.364544+00:00",
       "title": "Product Owner ERP [Luxe-Retail] (H/F)"
-    },
-    "b7e79757f58cb852": {
-      "company": "Airbnb",
-      "first_seen": "2026-09-01T07:11:59.514123+00:00",
-      "title": "Machine Learning Engineer - Relevance and Personalization"
     },
     "b7fe37ff6f173934": {
       "company": "Atos",
@@ -26131,11 +26097,6 @@
       "company": "Guidehouse",
       "first_seen": "2026-10-23T09:04:33.162473+00:00",
       "title": "New Grad 2027: Technical Associate Application Developer"
-    },
-    "bd0cd4702d1d1c4d": {
-      "company": "Cisco",
-      "first_seen": "2026-09-01T01:36:14.974477+00:00",
-      "title": "Software Engineer 2"
     },
     "bd1afd3b3b7a83cb": {
       "company": "Qorvo",
@@ -28843,11 +28804,6 @@
       "first_seen": "2026-10-27T07:14:54.716406+00:00",
       "title": "New Grad 2027: Quantitative Strategy Developer"
     },
-    "d0ac84fba2d3480f": {
-      "company": "Qualcomm",
-      "first_seen": "2026-09-01T01:36:14.974477+00:00",
-      "title": "GPU Research Engineer - GPU ASICS Engineering"
-    },
     "d0accbbee8d50252": {
       "company": "Mastercard",
       "first_seen": "2026-09-14T21:25:32.309115+00:00",
@@ -29929,11 +29885,6 @@
       "company": "ByteDance",
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
       "title": "New Grad 2027: Machine Learning Backend Engineer (AML MLDev)"
-    },
-    "d86f0b6bf0cadb7a": {
-      "company": "IXL Learning",
-      "first_seen": "2026-09-01T07:11:59.514123+00:00",
-      "title": "Associate Product Manager New Grad"
     },
     "d8801decc64dd18b": {
       "company": "Civils de la Défense - Ministère des Armées et des Anciens combattants",
@@ -31302,11 +31253,6 @@
       "company": "Capgemini",
       "first_seen": "2026-09-11T12:34:25.224224+00:00",
       "title": "Architecte Solutions logiciel Aéronautique/Défense"
-    },
-    "e27bca0e616fe99c": {
-      "company": "Travelers",
-      "first_seen": "2026-09-01T07:11:59.514123+00:00",
-      "title": "Product Management Development Program - Pricing Analyst"
     },
     "e285747a84bdd7cf": {
       "company": "AMD",
@@ -34836,11 +34782,6 @@
       "first_seen": "2026-09-23T13:19:37.655268+00:00",
       "title": "Contract Software Engineer - DOM Core Firefox/Gecko"
     },
-    "fe685c0e0cac6e81": {
-      "company": "Eaton",
-      "first_seen": "2026-09-01T07:11:59.514123+00:00",
-      "title": "Product Engineer - Engineering"
-    },
     "fe6cc5d9cb08019e": {
       "company": "ACTIVUS Group",
       "first_seen": "2026-11-11T18:20:24.674534+00:00",
@@ -34860,11 +34801,6 @@
       "company": "Exotrail",
       "first_seen": "2026-10-18T14:16:50.953537+00:00",
       "title": "Industrialisation Engineer F/M"
-    },
-    "fea8aedb01dde190": {
-      "company": "NXP Semiconductors",
-      "first_seen": "2026-09-01T01:36:14.974477+00:00",
-      "title": "Systems & Applications Engineer - Entry Level"
     },
     "feba359eab425492": {
       "company": "Auchan",
