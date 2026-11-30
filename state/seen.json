@@ -354,11 +354,6 @@
       "first_seen": "2026-11-26T01:30:36.620281+00:00",
       "title": "Digital Workplace Engineer"
     },
-    "02a5003a047929b6": {
-      "company": "FLSmidth",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Technical Product Development Engineer 1"
-    },
     "02aa456ae274feb4": {
       "company": "Safran",
       "first_seen": "2026-09-16T13:05:04.822696+00:00",
@@ -2136,11 +2131,6 @@
       "first_seen": "2026-09-30T14:34:52.226311+00:00",
       "title": "Data Product Owner H/F"
     },
-    "0eedf7353e8f5b06": {
-      "company": "Johnson & Johnson",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "R&D Applications"
-    },
     "0ef4414ad92ac248": {
       "company": "Webnet",
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
@@ -3777,6 +3767,11 @@
       "first_seen": "2026-10-29T07:58:21.327775+00:00",
       "title": "AI Enabled Device Modeling"
     },
+    "1b9354e8fc9f240b": {
+      "company": "XAnge",
+      "first_seen": "2026-11-30T01:03:45.015759+00:00",
+      "title": "VC Associate AI"
+    },
     "1b975083544dce12": {
       "company": "Société Générale",
       "first_seen": "2026-10-31T14:59:24.817207+00:00",
@@ -4709,11 +4704,6 @@
       "company": "Wake It Up",
       "first_seen": "2026-10-19T18:58:32.864665+00:00",
       "title": "Software / Platform Engineer Java Kafka  – Editeur SaaS IA"
-    },
-    "22ab5f91699409bb": {
-      "company": "Capital One",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Technology Development Program Associate"
     },
     "22aff0b58331a1b7": {
       "company": "Apple",
@@ -5648,11 +5638,6 @@
       "company": "Accenture",
       "first_seen": "2026-11-12T23:10:30.541610+00:00",
       "title": "Software Engineering Associate"
-    },
-    "28bbd93f590d456f": {
-      "company": "Bristol Myers Squibb",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Technology Rotational Development Program Associate"
     },
     "28bfc46f9ef724e5": {
       "company": "Thales",
@@ -7622,6 +7607,11 @@
       "first_seen": "2026-11-02T19:08:06.208405+00:00",
       "title": "Chargé communication et réseaux sociaux (H/F)"
     },
+    "3773a3c68482b4ae": {
+      "company": "Liora",
+      "first_seen": "2026-11-30T01:03:45.015759+00:00",
+      "title": "Admin Sys/Cyber (H/F) | CDI"
+    },
     "37893ffc00eaaabd": {
       "company": "Eveler",
       "first_seen": "2026-09-21T17:51:26.321619+00:00",
@@ -8694,11 +8684,6 @@
       "first_seen": "2026-10-03T11:32:21.660547+00:00",
       "title": "Chef-fe de projets SAP F/H"
     },
-    "3f69c7f249ff5c92": {
-      "company": "The Home Depot",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Associate Product Manager - Product Management Program"
-    },
     "3f6b99b512706751": {
       "company": "EDF",
       "first_seen": "2026-11-11T18:20:24.674534+00:00",
@@ -9019,11 +9004,6 @@
       "company": "Micron Technology",
       "first_seen": "2026-10-27T23:27:05.266498+00:00",
       "title": "Memory Design Engineer New Grad - HBM"
-    },
-    "41efa263be596a6e": {
-      "company": "Micron Technology",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Design Readiness Engineer New Grad"
     },
     "41f4313e8ba92932": {
       "company": "NTT DATA",
@@ -12103,11 +12083,6 @@
       "company": "MARGO",
       "first_seen": "2026-09-01T13:02:29.035756+00:00",
       "title": "DevOps - H/F"
-    },
-    "5790ccd80b0ef47a": {
-      "company": "Intel",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "CPU Core Physical Design Engineer"
     },
     "579ded2e5e89c52e": {
       "company": "Qualcomm",
@@ -23721,11 +23696,6 @@
       "first_seen": "2026-11-03T17:29:53.993274+00:00",
       "title": "Cust Ops – SaaS, Data & IA – Industrie / Supply Chain"
     },
-    "ac8d238cf1633917": {
-      "company": "AMD",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "AI Applications Engineer - Wired and Wireless Business Team - Adaptive and Embedded Computing Group"
-    },
     "ac8d3bd5183693a0": {
       "company": "Accenture France",
       "first_seen": "2026-10-20T13:17:51.199312+00:00",
@@ -24539,6 +24509,12 @@
       "first_seen": "2026-10-08T02:27:58.454985+00:00",
       "title": "Software Engineer 1 - Ground Software"
     },
+    "b2c4619abc2dba05": {
+      "ats_key": "gh:4963958101",
+      "company": "QphoX",
+      "first_seen": "2026-11-30T01:03:45.015759+00:00",
+      "title": "RF Electronics Engineer (D/F/M)"
+    },
     "b2c8d3e790bcc2c5": {
       "ats_key": "gh:7990158003",
       "company": "Celonis",
@@ -24670,11 +24646,6 @@
       "company": "LG Electronics",
       "first_seen": "2026-09-03T16:54:32.660528+00:00",
       "title": "Product Planning Program Manager"
-    },
-    "b3706e64d0148d50": {
-      "company": "LexisNexis Risk Solutions",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Software Engineer New Grad - Risk Solutions Technology Graduate Program"
     },
     "b3718dae55e8cc8e": {
       "company": "GazelEnergie",
@@ -32452,11 +32423,6 @@
       "company": "Qualcomm",
       "first_seen": "2026-09-08T23:09:56.901258+00:00",
       "title": "Physical Design Engineer - ASICS Engineering"
-    },
-    "eb89a31e7a2da296": {
-      "company": "Intel",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "RTL Design Engineer"
     },
     "eb8ce3c4710630dc": {
       "company": "Apple",
