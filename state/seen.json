@@ -112,6 +112,11 @@
       "first_seen": "2026-10-24T14:14:03.842877+00:00",
       "title": "Responsable Transformation Finance ERP F/H"
     },
+    "008d71c0b7a8aa84": {
+      "company": "Rambus",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Lead MTS Power Management IC Application and Validation Engineer"
+    },
     "00963b55bd8e8e67": {
       "company": "TikTok",
       "first_seen": "2026-11-14T01:15:02.992789+00:00",
@@ -635,11 +640,6 @@
       "company": "Abb France",
       "first_seen": "2026-11-12T17:53:47.589767+00:00",
       "title": "Ingénieur R&D Firmware F/H"
-    },
-    "04e267a25823b3c3": {
-      "company": "Link Consulting",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Chef de projet DATA (H/F)"
     },
     "0501dd1336a75b6c": {
       "company": "NVIDIA",
@@ -1233,6 +1233,11 @@
       "seeded": true,
       "title": "Finance Systems Engineer"
     },
+    "09843b27c7fbd7f7": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)"
+    },
     "0985d0b81508d6b7": {
       "company": "Amazon",
       "first_seen": "2026-10-19T00:46:25.485691+00:00",
@@ -1373,6 +1378,11 @@
       "company": "Thales",
       "first_seen": "2026-11-04T18:26:01.324600+00:00",
       "title": "Operational Security  Access Administrator"
+    },
+    "0a76822d83278fe0": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Algorithm Application Scientist - Large Model Applications - Global Frontier Tech Recruitment Program"
     },
     "0a8dc7ad130bdee1": {
       "ats_key": "gh:8248317",
@@ -2105,11 +2115,6 @@
       "first_seen": "2026-09-28T18:24:37.036956+00:00",
       "title": "Data Scientist / AI Engineer"
     },
-    "0fac8d3e1e7f0f18": {
-      "company": "Keolis",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Administrateur systèmes industriels F/H 1 1"
-    },
     "0fb3280cd248e76a": {
       "company": "Micron Technology",
       "first_seen": "2026-09-15T00:14:23.337006+00:00",
@@ -2229,11 +2234,6 @@
       "first_seen": "2026-11-15T07:30:35.456231+00:00",
       "title": "Deep Learning Framework Communications Engineer"
     },
-    "1111daf74a64e4ca": {
-      "company": "Orakl Oncology",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Research Scientist"
-    },
     "111c21ea126d8002": {
       "company": "Orano",
       "first_seen": "2026-10-15T13:54:17.199241+00:00",
@@ -2253,11 +2253,6 @@
       "company": "Illinois Tool Works",
       "first_seen": "2026-11-14T15:30:59.233929+00:00",
       "title": "Software Engineer"
-    },
-    "114fdd7da3177f77": {
-      "company": "Thales",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Responsable Activités Gestion Cybersécurité F/H"
     },
     "115cceb8feed89bd": {
       "company": "NRG Energy",
@@ -2620,11 +2615,6 @@
       "first_seen": "2026-09-07T13:57:10.044343+00:00",
       "title": "Digital Physical Design Engineer"
     },
-    "1471f85c59ed3b3d": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Développeur Fullstack - Services Financiers - Angers"
-    },
     "1474aa188a04876a": {
       "company": "NTT DATA",
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
@@ -2634,11 +2624,6 @@
       "company": "Applied Materials",
       "first_seen": "2026-10-16T05:24:37.661007+00:00",
       "title": "Product Management 2 New Grad"
-    },
-    "14814ec64fbbb3e2": {
-      "company": "NTT DATA",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Cybersecurity System Engineer"
     },
     "148be15231148033": {
       "company": "TikTok",
@@ -2695,6 +2680,12 @@
       "company": "ORSYS",
       "first_seen": "2026-10-04T15:07:17.071664+00:00",
       "title": "DEVELOPPEUR .NET ET PYTHON H/F – PARIS LA DÉFENSE"
+    },
+    "15005928417748c9": {
+      "ats_key": "gh:8163709",
+      "company": "DoorDash",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Software Engineer 1 - Entry-Level"
     },
     "1521937a1b79ec67": {
       "ats_key": "ashby:90879967-1071-4d05-9180-6e18023ed887",
@@ -2821,11 +2812,6 @@
       "company": "NTT DATA",
       "first_seen": "2026-11-09T18:15:25.588891+00:00",
       "title": "[Staffing/Freelance] DevOps Engineer"
-    },
-    "165a20c016992ee1": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Data engineer- Services Financiers- Strasbourg"
     },
     "165a2778b6321b82": {
       "company": "NVIDIA",
@@ -3020,11 +3006,6 @@
       "company": "Simplycure",
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
       "title": "Product Builder · Full-Stack TypeScript (AI-native)"
-    },
-    "1814bd35a616f036": {
-      "company": "NTT DATA",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "OT Security Consultant"
     },
     "1821095bb7d83c04": {
       "company": "Amgen",
@@ -3302,11 +3283,6 @@
       "seeded": true,
       "title": "Machine Learning Scientist - Regulatory Reporting Technology"
     },
-    "19f7a7d384a0a890": {
-      "company": "Dynatrace",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Software Engineer - Early Career (m/f/x)"
-    },
     "1a2d3aebea675a15": {
       "company": "Tesla",
       "first_seen": "2026-09-17T14:39:13.296346+00:00",
@@ -3392,11 +3368,6 @@
       "company": "ByteDance",
       "first_seen": "2026-12-04T09:05:22.796883+00:00",
       "title": "Multi-Cloud CDN Platform Engineer Graduate - CDN Platform"
-    },
-    "1aa4da299715ae58": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Développeur Mainframe & Java ou C# - Services Financiers- Strasbourg"
     },
     "1aae26c8ea7f74e8": {
       "company": "Mistral Ai",
@@ -3698,11 +3669,6 @@
       "first_seen": "2026-10-05T23:41:32.082571+00:00",
       "title": "Software Engineer 1"
     },
-    "1d32cb4156b7981a": {
-      "company": "Doctrine",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Confirmed Machine Learning Engineer (Productivity)"
-    },
     "1d35b70d4d05658a": {
       "company": "Capgemini",
       "first_seen": "2026-11-12T17:53:47.589767+00:00",
@@ -3770,11 +3736,6 @@
       "company": "Wolt",
       "first_seen": "2026-09-11T12:34:25.224224+00:00",
       "title": "Compliance Quality Assurance Specialist"
-    },
-    "1dd25df6355b6762": {
-      "company": "Safran Aircraft Engines",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Ingénieur-e logiciel bancs de test F/H"
     },
     "1dd4f84f0ebe1889": {
       "company": "ByteDance",
@@ -3893,11 +3854,6 @@
       "company": "Analog Devices",
       "first_seen": "2026-10-16T00:03:21.204692+00:00",
       "title": "Design Evaluation Engineer"
-    },
-    "1ef86c0d7db9f484": {
-      "company": "DiliTrust",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Software Engineer - AI Platform (Frontend)"
     },
     "1f05df4d27d650ab": {
       "company": "Oresys",
@@ -4167,11 +4123,6 @@
       "company": "Scaleway",
       "first_seen": "2026-11-28T03:03:26.542242+00:00",
       "title": "Backend Software Engineer (Python / DevOps)"
-    },
-    "216dce798f82b37e": {
-      "company": "Naval Group [FR]",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "CDI – Chargé.e d'études systèmes embarqués Armes-sous-marines et drones (H/F)"
     },
     "217a5fe096e14ad9": {
       "company": "Axos Bank",
@@ -4721,6 +4672,11 @@
       "company": "Garmin",
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
       "title": "Software Engineer 1 - Connect IQ Applications"
+    },
+    "25481fcaf20426d7": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program"
     },
     "254e2605652d8842": {
       "company": "Capgemini",
@@ -5528,11 +5484,6 @@
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
       "title": "Angular Developer (M/W)"
     },
-    "2b4271e08f59e01f": {
-      "company": "Qblox",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Modeling Engineer"
-    },
     "2b4e974e609b0024": {
       "ats_key": "sr:744000143268808",
       "company": "Wise",
@@ -5853,11 +5804,6 @@
       "company": "TikTok",
       "first_seen": "2026-11-01T11:39:12.374969+00:00",
       "title": "New Grad 2027: Software Engineer/Mobile Engineer (Ads Core Demonstration)"
-    },
-    "2e2576b8a95d36b9": {
-      "company": "NTT DATA",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "System Engineer – Data & Cloud Security"
     },
     "2e275734f58dc31a": {
       "ats_key": "ashby:31d09081-f5e7-45e4-b561-1c53d0ca9200",
@@ -6214,11 +6160,6 @@
       "company": "KLA Corporation",
       "first_seen": "2026-09-14T21:25:32.309115+00:00",
       "title": "Optical Engineer - EBeam"
-    },
-    "3181c1554294507e": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Développeur confirmé C# .NET Services Financiers Lille"
     },
     "3187310e9d08a8bc": {
       "company": "Argonne National Laboratory",
@@ -6912,11 +6853,6 @@
       "first_seen": "2026-11-05T16:05:32.944172+00:00",
       "title": "SRE / DevOps (H/F/NB)"
     },
-    "36a7f33a998477b6": {
-      "company": "Mass General Brigham",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Data Analyst 1"
-    },
     "36adad30282a7d2a": {
       "company": "Sekoia",
       "first_seen": "2026-11-04T18:26:01.324600+00:00",
@@ -7178,11 +7114,6 @@
       "first_seen": "2026-11-06T18:50:43.167253+00:00",
       "title": "Responsable Maîtrise d'Ouvrage Logiciel - Station de Contrôle Terrestre  F/H"
     },
-    "3877a5e73a180b00": {
-      "company": "Mistral Ai",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Research Engineer, Forge"
-    },
     "38a8349fff20bb71": {
       "company": "Hublo",
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
@@ -7415,11 +7346,6 @@
       "company": "Riot",
       "first_seen": "2026-09-25T16:27:30.066658+00:00",
       "title": "Backend Engineer"
-    },
-    "3a52dcf6373185c7": {
-      "company": "NTT DATA",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Junior SIEM Engineer"
     },
     "3a5772d5b4a06f9f": {
       "ats_key": "ashby:c6d79161-748c-43a4-a762-95826ed8847f",
@@ -8133,11 +8059,6 @@
       "first_seen": "2026-09-23T13:19:37.655268+00:00",
       "title": "CPU Architecture and RTL Design Engineer"
     },
-    "3fe58dc8ada2f463": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Développeur(se) Python/Devops - Services Financiers - Paris"
-    },
     "3fe848541647d0b1": {
       "company": "Mistral Ai",
       "first_seen": "2026-11-14T15:30:59.233929+00:00",
@@ -8397,11 +8318,6 @@
       "first_seen": "2026-10-31T14:59:24.817207+00:00",
       "title": "Automotive Diagnostic Support Engineer | Spanish, Italian & Portuguese Speakers"
     },
-    "4265c02bba22daab": {
-      "company": "SIPLEC E.LECLERC",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Expert Technique SAP - ABAP & S/4HANA - H/F"
-    },
     "426649b87da1ad96": {
       "company": "AP-HP - Direction des Services Numériques (DSN)",
       "first_seen": "2026-10-30T13:48:03.984357+00:00",
@@ -8422,26 +8338,11 @@
       "first_seen": "2026-10-05T17:49:28.419181+00:00",
       "title": "JINTO - AI Engineer / Ingénieur IA"
     },
-    "4286df11d62af44a": {
-      "company": "Naval Group [FR]",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "CDI –  Responsable Système Cloud Infrastructures Numériques Embarquées H/F"
-    },
-    "428819980720801b": {
-      "company": "Lowes Foods Grocery Stores",
-      "first_seen": "2026-09-05T17:06:53.428235+00:00",
-      "title": "Community Table Coordinator"
-    },
     "4289f9b45831c42a": {
       "ats_key": "lever:af1cfae3-4584-401c-966f-4a0bd97ba46c",
       "company": "Qonto",
       "first_seen": "2026-10-15T13:54:17.199241+00:00",
       "title": "People Data Analyst"
-    },
-    "428b7282564f2fb1": {
-      "company": "AXA",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Contrôleur financier & Data Analyst  (CDD / STA)"
     },
     "42988e5ce032c594": {
       "company": "Open",
@@ -9237,11 +9138,6 @@
       "first_seen": "2026-11-01T11:39:12.374969+00:00",
       "title": "New Grad 2027: Software Engineer, Global CRM"
     },
-    "483e6a7d2fa7906b": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Développeur Java Angular - Services Financiers -Lille"
-    },
     "4865dfcde221a7ee": {
       "company": "Invesco",
       "first_seen": "2026-10-04T09:18:09.023952+00:00",
@@ -9462,11 +9358,6 @@
       "company": "ByteDance",
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
       "title": "New Grad 2027: Software Engineer (Data-Infrastructure-Network-Application Network-Global Traffic Architecture)"
-    },
-    "4a07e60504221692": {
-      "company": "NTT DATA",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Cybersecurity Software Engineer"
     },
     "4a0b6d74866dd815": {
       "ats_key": "gh:7838591",
@@ -10313,6 +10204,11 @@
       "first_seen": "2026-11-12T17:53:47.589767+00:00",
       "title": "Développeur.euse iOS @Chargemap"
     },
+    "50b376b5a4702768": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Graduate Research Scientist - Multimedia Standards - Global Tech Research Program"
+    },
     "50bd4ab15dc74962": {
       "company": "Sierra Space",
       "first_seen": "2026-10-14T00:07:02.068474+00:00",
@@ -10637,11 +10533,6 @@
       "first_seen": "2026-09-11T07:45:57.548335+00:00",
       "title": "Software Engineer - CoreAI"
     },
-    "5355fa6c7de9ef92": {
-      "company": "Safran",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Responsable technique produit - calculateurs embarqués F/H"
-    },
     "535a50c6adbd69fb": {
       "ats_key": "ashby:cb1d045d-6b64-4864-96f1-d28d753b7132",
       "company": "Alan",
@@ -10747,11 +10638,6 @@
       "company": "FINARE",
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
       "title": "uriste Conformité / Suivi de Contrôle Réseau en Assurances H/F"
-    },
-    "540c8bff81c8c43c": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Chef de projet IT - Services Financiers - Strasbourg"
     },
     "541a5fb8a1dfe289": {
       "ats_key": "ashby:1b1832f6-0b28-472e-95c4-3ffe6a9ffa7c",
@@ -11246,11 +11132,6 @@
       "first_seen": "2026-09-28T18:24:37.036956+00:00",
       "title": "Architecte Salesforce - F/H"
     },
-    "57f5af54449ac149": {
-      "company": "Naval Group [FR]",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "CDI - Ingénieur Electronique Systèmes embarqués - F/H"
-    },
     "5817ef6958f18446": {
       "company": "Apple",
       "first_seen": "2026-11-07T17:22:52.121070+00:00",
@@ -11486,11 +11367,6 @@
       "company": "Keysight Technologies",
       "first_seen": "2026-09-23T07:18:01.812060+00:00",
       "title": "R&D Engineer 1"
-    },
-    "5a1460a002b5d60b": {
-      "company": "Tyson Foods",
-      "first_seen": "2026-09-05T17:06:53.428235+00:00",
-      "title": "Analytics Analyst"
     },
     "5a27a789db7c7a65": {
       "company": "France Travail DGA Tech",
@@ -12919,11 +12795,6 @@
       "first_seen": "2026-09-19T11:53:37.450769+00:00",
       "title": "Front-end Engineer"
     },
-    "65a3b0785771ca9e": {
-      "company": "HOLENEK INGENIERIE",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Administrateur base de données (H/F)"
-    },
     "65ada2d71bba2707": {
       "company": "Capgemini",
       "first_seen": "2026-09-08T13:17:37.660070+00:00",
@@ -12975,6 +12846,11 @@
       "company": "Capgemini",
       "first_seen": "2026-09-09T12:42:27.975721+00:00",
       "title": "Ingénieure/Ingénieur Réseau"
+    },
+    "65f3d866089c2e9a": {
+      "company": "University of Chicago",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Data Science Associate"
     },
     "6615847700c21db2": {
       "company": "MBDA France",
@@ -13089,11 +12965,6 @@
       "company": "Zenika",
       "first_seen": "2026-11-11T18:20:24.674534+00:00",
       "title": "Consultant DevOps Cloud F/H/X"
-    },
-    "66aeae27a7ed7163": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Référent(e) Technico fonctionnel Mainframe - Services Financiers - Lille"
     },
     "66bdfaa82edfc942": {
       "company": "Bureaudestalents",
@@ -14238,6 +14109,11 @@
       "first_seen": "2026-11-15T00:42:41.742372+00:00",
       "title": "ASIC Design and Integration Engineer – Silicon Security"
     },
+    "6f202352660332bb": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Research Scientist - Recommendation Modeling & Large-scale Computing Infrastructure - Global Frontier Tech Recruitment Program - 2027 Start - PhD"
+    },
     "6f24485ec81c6a5b": {
       "ats_key": "gh:4959095101",
       "company": "Kinexon",
@@ -14534,11 +14410,6 @@
       "first_seen": "2026-09-22T15:25:00.833736+00:00",
       "title": "Développeur Full Stack Java confirmé (H/F)"
     },
-    "719409f52847db4d": {
-      "company": "NTT DATA",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Junior Cybersecurity System Engineer"
-    },
     "71b27835dbd584ed": {
       "company": "NTT DATA",
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
@@ -14690,16 +14561,6 @@
       "company": "Groupe SII",
       "first_seen": "2026-09-27T12:42:23.504397+00:00",
       "title": "Administrateur Systèmes & Réseaux (F/H)"
-    },
-    "72b16a11c1dde440": {
-      "company": "Ornikar",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Frontend Engineer"
-    },
-    "72b93f5cef28c3d5": {
-      "company": "Link Consulting",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Chef de projet IT (H/F)"
     },
     "72cd3dc87d4baf12": {
       "company": "Polynom",
@@ -15270,11 +15131,6 @@
       "first_seen": "2026-10-30T00:34:31.010287+00:00",
       "title": "Associate System Platforms Engineer - FPGA - Software"
     },
-    "770be927b03fe1ca": {
-      "company": "Lucca",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Platform Engineer .NET"
-    },
     "770eb32b569bd364": {
       "ats_key": "sr:743999674047805",
       "company": "9to9 Software Solutions",
@@ -15362,6 +15218,12 @@
       "company": "Dust",
       "first_seen": "2026-11-24T03:46:12.054350+00:00",
       "title": "Software Engineer"
+    },
+    "77c82c3f99d0a3d0": {
+      "ats_key": "gh:4866608101",
+      "company": "JetBrains",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Software Developer  Java/ Node.JS (Web Development Team)"
     },
     "77d006d50f2de290": {
       "company": "NVIDIA",
@@ -15525,6 +15387,11 @@
       "company": "Iberdrola Group",
       "first_seen": "2026-10-27T01:05:06.078868+00:00",
       "title": "Technology, Digital & Analytics"
+    },
+    "78dcaa14582633c3": {
+      "company": "CrowdStrike",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Engineer 3 - OverWatch Labs"
     },
     "78f5ef9bf1d65c6d": {
       "company": "MBDA France",
@@ -16110,11 +15977,6 @@
       "first_seen": "2026-10-22T11:06:35.877691+00:00",
       "title": "Software Engineer - Marketing Automation (all genders)"
     },
-    "7d87c8f5f6623c5b": {
-      "company": "Crédit Agricole",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "CDD - Data scientist H/F"
-    },
     "7d8d575c1b429b79": {
       "company": "Viavi Solutions",
       "first_seen": "2026-10-26T21:18:57.839615+00:00",
@@ -16515,11 +16377,6 @@
       "first_seen": "2026-10-23T14:38:58.143135+00:00",
       "title": "Consultant.e Data Tableau"
     },
-    "80cdbb76f5aaf9b2": {
-      "company": "Oxylabs",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Data Analyst"
-    },
     "80d3e438c93769a9": {
       "ats_key": "gh:8011740003",
       "company": "Shift Technology",
@@ -16854,6 +16711,11 @@
       "first_seen": "2026-10-31T14:59:24.817207+00:00",
       "title": "Consultant Expérimenté IA Trust F/H"
     },
+    "83580095e5d22df5": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global Frontier Tech Recruitment Program - 2027 Start - PhD"
+    },
     "835ac3ef693d2b0c": {
       "company": "Further",
       "first_seen": "2026-11-21T07:56:52.070997+00:00",
@@ -16924,11 +16786,6 @@
       "company": "Hewlett Packard Enterprise",
       "first_seen": "2026-09-16T01:02:58.564596+00:00",
       "title": "Manageability Firmware Engineer"
-    },
-    "83e8c0b6bf2a7d7c": {
-      "company": "DiliTrust",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "FullStack Software Engineer (Node.js / Vue.js)"
     },
     "83faeb215d03fce3": {
       "company": "Johnson & Johnson",
@@ -17061,6 +16918,12 @@
       "first_seen": "2026-10-29T01:30:15.294107+00:00",
       "title": "New Grad 2026: Machine Learning Engineer, Machine Learning"
     },
+    "84db40b14998bfe1": {
+      "ats_key": "recruitee:mayflower/data-scientist-moderation",
+      "company": "Mayflower",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Data Scientist (Moderation)"
+    },
     "84e1d38d547dd4ef": {
       "company": "TikTok",
       "first_seen": "2026-09-19T01:06:11.492022+00:00",
@@ -17169,11 +17032,6 @@
       "first_seen": "2026-09-17T14:39:13.296346+00:00",
       "title": "Data Scientist - F/H - Lille"
     },
-    "85be4970a47f53b0": {
-      "company": "Open",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Administrateur Bases de données H/F"
-    },
     "85c0431509076e01": {
       "ats_key": "gh:4865559101",
       "company": "Helsing",
@@ -17205,6 +17063,11 @@
       "company": "AxLR SATT",
       "first_seen": "2026-09-09T12:42:27.975721+00:00",
       "title": "Data Analyst / Data Scientist (H/F)"
+    },
+    "86060f5091ba8331": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Research Scientist - AI Agent Memory Infrastructure - Global Frontier Tech Recruitment Program"
     },
     "8623160fcfad6771": {
       "company": "Atos",
@@ -17826,6 +17689,11 @@
       "company": "Accenture France",
       "first_seen": "2026-10-01T17:15:27.331879+00:00",
       "title": "AI Transformation & Process Excellence Consultant"
+    },
+    "8a85d30c408bb3d8": {
+      "company": "Amazon",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Software Development Engineer - AWS Data Services"
     },
     "8a8d130da49a2548": {
       "ats_key": "gh:8441740",
@@ -18473,11 +18341,6 @@
       "first_seen": "2026-10-15T13:54:17.199241+00:00",
       "title": "V&V Engineer - CDI - Francazal"
     },
-    "8ff25a7e8c82984b": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Data Engineer Snowflake - Services Financiers – Lille"
-    },
     "8ffdad87646e9ab7": {
       "ats_key": "lever:403b3a4d-3d3f-4dc7-8d64-68d5d6c57ca9",
       "company": "Veepee",
@@ -18533,11 +18396,6 @@
       "company": "MARGO",
       "first_seen": "2026-09-21T17:51:26.321619+00:00",
       "title": "Développeur Python R&D |  Practice SE MARGO"
-    },
-    "908bb9b5e7c241f3": {
-      "company": "Keolis",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Data Engineer  F/H/X"
     },
     "908c214909e11208": {
       "company": "BlaBlaCar",
@@ -20221,11 +20079,6 @@
       "first_seen": "2026-10-06T17:52:31.595856+00:00",
       "title": "Experienced Software Engineer-Backend Major - Code Foundations"
     },
-    "9e27fe8e7fc16f9a": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Développeur(se).NET confirmé(e) Services Financiers Lille"
-    },
     "9e37ed823ba13295": {
       "company": "Atos",
       "first_seen": "2026-11-08T15:45:38.431706+00:00",
@@ -21025,11 +20878,6 @@
       "first_seen": "2026-11-08T15:45:38.431706+00:00",
       "title": "Consultant-e SAP ADV F/H"
     },
-    "a3d69813701669aa": {
-      "company": "Dougs",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Software Engineer Full Stack (NestJS / Angular) - Squad Operations H/F"
-    },
     "a3d82ff74e92827e": {
       "ats_key": "gh:4947477101",
       "company": "IONOS",
@@ -21058,11 +20906,6 @@
       "company": "Adyen",
       "first_seen": "2026-10-02T15:20:22.219515+00:00",
       "title": "Junior Data Analyst- Finance and Commercial"
-    },
-    "a3fb3b6e485bc497": {
-      "company": "Thales",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Ingénieur IA - Digitalisation des Services F/H"
     },
     "a40c49caf5ccc67d": {
       "company": "La Poste Groupe",
@@ -21151,11 +20994,6 @@
       "company": "Exelixis",
       "first_seen": "2026-10-30T00:34:31.010287+00:00",
       "title": "Associate Engineer - AI and Agentics"
-    },
-    "a4f8c95edc3a4ad2": {
-      "company": "Artefact",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Data Scientist"
     },
     "a4ffd3f9ad9e05f8": {
       "company": "SYXPERIANE",
@@ -22155,6 +21993,12 @@
       "first_seen": "2026-09-08T17:43:54.715027+00:00",
       "title": "Product Engineer"
     },
+    "abb9c2c01c9253af": {
+      "ats_key": "recruitee:mayflower/data-scientist-search-recommendations",
+      "company": "Mayflower",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Data Scientist (Search & Recommendations)"
+    },
     "abc03c2dc44863f0": {
       "company": "Linking Talents",
       "first_seen": "2026-09-20T13:55:15.459335+00:00",
@@ -22398,11 +22242,6 @@
       "first_seen": "2026-10-27T23:27:05.266498+00:00",
       "title": "SoC Physical Design Engineer - Place and Route"
     },
-    "ad8a6c3e76cb24bd": {
-      "company": "EDF",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Chef de projet informatique \"Autres SI Finance\" H/F"
-    },
     "ad8a8bbb46bc7410": {
       "company": "OVHcloud",
       "first_seen": "2026-10-16T15:10:32.005909+00:00",
@@ -22418,11 +22257,6 @@
       "company": "Procter & Gamble",
       "first_seen": "2026-11-22T23:11:15.294095+00:00",
       "title": "Advanced Analytics Manager - Analytics & Insights"
-    },
-    "ada1645c34193150": {
-      "company": "Modjo",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "AI Engineer"
     },
     "adac20b1f42a3698": {
       "company": "Tesla",
@@ -22964,11 +22798,6 @@
       "first_seen": "2026-10-23T03:15:46.989626+00:00",
       "title": "ASIC Engineer - Project Leo"
     },
-    "b207e8c922656abd": {
-      "company": "Thales",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Ingénieur Systèmes - Algorithmie et IA Radar Ground Master F/H"
-    },
     "b21c0ae1d1ba930e": {
       "company": "Polynom",
       "first_seen": "2026-10-14T16:28:17.759792+00:00",
@@ -23054,11 +22883,6 @@
       "company": "ByteDance",
       "first_seen": "2026-11-12T23:10:30.541610+00:00",
       "title": "ASIC Design Engineer Graduate - Video Silicon IP"
-    },
-    "b2ddb1d2f562a777": {
-      "company": "IONOS",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Cloud Operations Engineer (m/w/d)"
     },
     "b2edafd92e09dddc": {
       "company": "Alltricks",
@@ -23981,11 +23805,6 @@
       "first_seen": "2026-09-30T07:54:47.210563+00:00",
       "title": "System Engineer New Grad - Material Characterization"
     },
-    "b8e6706147b55ac5": {
-      "company": "Safran",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Identity & Security Expert F/H"
-    },
     "b8f02bfd2caef266": {
       "company": "ASI",
       "first_seen": "2026-10-01T17:15:27.331879+00:00",
@@ -24453,11 +24272,6 @@
       "company": "Havas France",
       "first_seen": "2026-09-06T11:55:59.030411+00:00",
       "title": "UNNEST - CDI - UNNEST - BI ENGINEER POWER BI - H/F"
-    },
-    "bc1a204c18ffdf43": {
-      "company": "Dynatrace",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "AI- first Information Developer"
     },
     "bc1a645b8f5872bd": {
       "ats_key": "ashby:9d37e6e0-15d9-4af1-b552-729bacbc4a2a",
@@ -24989,11 +24803,6 @@
       "first_seen": "2026-10-04T02:21:37.502125+00:00",
       "title": "ASIC Verification Engineer – New College Grad 2026"
     },
-    "c030781645ad5648": {
-      "company": "Deliveryhero",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Data Analytics Engineer (They/She/He)"
-    },
     "c0321bd62922c5b2": {
       "company": "Bpifrance",
       "first_seen": "2026-09-17T14:39:13.296346+00:00",
@@ -25372,16 +25181,6 @@
       "first_seen": "2026-10-09T16:56:17.185718+00:00",
       "title": "Commercial Graduate Solution Engineering Path  - Eastern Europe - Polish or Croatian or Czech Market"
     },
-    "c3b9a40d20bdd2f8": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Data Engineer confirmé(e) - Assurance - Lille"
-    },
-    "c3cdb131e7ea95d4": {
-      "company": "Dougs",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Software Engineer Fullstack - Cross-functional Team H/F"
-    },
     "c3cec62b25ca89ad": {
       "ats_key": "lever:df8bf76b-2626-4bb2-b4f2-dbefb165228a",
       "company": "Datalab USA",
@@ -25456,6 +25255,11 @@
       "first_seen": "2026-11-12T23:10:30.541610+00:00",
       "title": "New Grad 2027: Software Engineer, Semiconductor Technology"
     },
+    "c45cd54d6601d377": {
+      "company": "Intel",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "CAD/EDA Tools Automation Engineer"
+    },
     "c45e5bca3fb3bb12": {
       "company": "Crédit Agricole",
       "first_seen": "2026-10-15T13:54:17.199241+00:00",
@@ -25471,11 +25275,6 @@
       "company": "Zscaler",
       "first_seen": "2026-11-21T00:33:56.172434+00:00",
       "title": "Software Development Engineer"
-    },
-    "c47bed66c4ff3cb4": {
-      "company": "Keolis",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Administrateur système billettique F/H/X"
     },
     "c47c25cb101f3a8b": {
       "company": "Capgemini",
@@ -25711,11 +25510,6 @@
       "first_seen": "2026-11-19T18:50:09.102688+00:00",
       "title": "Implementation Engineer II"
     },
-    "c660ef0cc6e371cc": {
-      "company": "Keolis",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Responsable Maintenance & RAO Infrastructure F/H"
-    },
     "c664da7f9280a813": {
       "company": "Palo Alto Networks",
       "first_seen": "2026-10-04T22:41:45.512327+00:00",
@@ -25834,11 +25628,6 @@
       "first_seen": "2026-09-12T13:50:34.116563+00:00",
       "title": "Data Analyst - Services Publics - Bordeaux"
     },
-    "c74fd1a22080549f": {
-      "company": "Skello",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Junior Software Engineer"
-    },
     "c7676baae0e771c2": {
       "ats_key": "lever:80b6b73c-eccf-4844-b3fd-31e6f8765249",
       "company": "Pigment",
@@ -25953,11 +25742,6 @@
       "company": "Onoff",
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
       "title": "Technical Support Engineer (L2)"
-    },
-    "c840b9407c64952f": {
-      "company": "Link Consulting",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Data Engineer (H/F)"
     },
     "c86417861b89710d": {
       "company": "BPCE INFOGERANCE & TECHNOLOGIES",
@@ -26251,6 +26035,11 @@
       "first_seen": "2026-11-04T18:26:01.324600+00:00",
       "title": "Data Engineer F/H"
     },
+    "ca5f5e9f42a01767": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Graduate Research Scientist - Multiple Teams"
+    },
     "ca680ce7bf008e7e": {
       "company": "Microsoft",
       "first_seen": "2026-11-07T04:30:28.378933+00:00",
@@ -26366,11 +26155,6 @@
       "company": "Nokia",
       "first_seen": "2026-09-09T02:56:14.486231+00:00",
       "title": "Analog Test & Characterization Engineer"
-    },
-    "cb29e8d4b95049ef": {
-      "company": "Artelys",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Ingénieur confirmé Devops F/H"
     },
     "cb2f7a4355ab7d90": {
       "ats_key": "sr:744000152947419",
@@ -27589,11 +27373,6 @@
       "first_seen": "2026-10-23T18:52:40.191739+00:00",
       "title": "Associate Product Engineer"
     },
-    "d4f0671f12db615b": {
-      "company": "Tyson Foods",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Customer Category Analyst - Costco"
-    },
     "d4f2eca69dfff9ad": {
       "company": "Capital One",
       "first_seen": "2026-09-14T17:37:06.977279+00:00",
@@ -27983,11 +27762,6 @@
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
       "title": "Ingénieure / Ingénieur R&D Physical AI et robotique cognitive"
     },
-    "d7c6d652e9a2bdde": {
-      "company": "Safran",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "TechLead IA Applications Digitales F/H"
-    },
     "d7c8ec8130a83d8e": {
       "company": "Citadel Securities",
       "first_seen": "2026-11-14T20:23:05.371721+00:00",
@@ -28295,11 +28069,6 @@
       "first_seen": "2026-10-14T23:38:52.001938+00:00",
       "title": "R&D Software Engineer - Electronic Measurement Systems"
     },
-    "da41f3af3d979933": {
-      "company": "Crédit Mutuel Arkéa",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Responsable Projets IA H/F"
-    },
     "da4484a39be1d349": {
       "company": "TikTok",
       "first_seen": "2026-11-12T23:10:30.541610+00:00",
@@ -28352,6 +28121,11 @@
       "company": "Wise",
       "first_seen": "2026-11-26T19:57:46.827855+00:00",
       "title": "Software Engineer - ERP Developer (Microsoft BC)"
+    },
+    "da9620c13e332b4d": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Power Methodology and Modeling Engineer New Grad"
     },
     "da9625905c71be7b": {
       "ats_key": "gh:8016687",
@@ -28511,11 +28285,6 @@
       "company": "TikTok",
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
       "title": "New Grad 2027: Software Engineer, Foundation Platform (Master's)"
-    },
-    "dbd3ab22efe7d9db": {
-      "company": "Marriott International",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Guest Experience Specialist"
     },
     "dbd78836c1f6574f": {
       "company": "TikTok",
@@ -29299,11 +29068,6 @@
       "first_seen": "2026-10-31T14:59:24.817207+00:00",
       "title": "Product Owner / Specification and Validation Engineer (Systèmes sol) - F/H"
     },
-    "e1aeb384f3f4f704": {
-      "company": "Sopra Steria",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Data Engineer confirmé(e)- Développement ETL -  Services Financiers - Lille"
-    },
     "e1afc95717751c9e": {
       "ats_key": "gh:8163929",
       "company": "Datadog",
@@ -29455,11 +29219,6 @@
       "company": "ResMed",
       "first_seen": "2026-10-23T03:15:46.989626+00:00",
       "title": "Associate Android Developer"
-    },
-    "e2e6d580c50c465d": {
-      "company": "Adyen",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Python Software Engineer, Knowledge Infrastructure"
     },
     "e2f7aac71516dc80": {
       "ats_key": "gh:8281022",
@@ -29671,6 +29430,11 @@
       "first_seen": "2026-09-28T18:24:37.036956+00:00",
       "title": "IT Support Specialist"
     },
+    "e46c199e8208f959": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Research Scientist - Driven Agent Self-Evolution - Global Frontier Tech Recruitment Program - 2027 Start - PhD"
+    },
     "e49c495df075e460": {
       "company": "Keysight Technologies",
       "first_seen": "2026-11-24T03:46:12.054350+00:00",
@@ -29696,11 +29460,6 @@
       "company": "Sopra Steria",
       "first_seen": "2026-10-03T11:32:21.660547+00:00",
       "title": "Développeur/se Full Stack - Services Publics - Toulouse"
-    },
-    "e4c5bf6b9b9c19e7": {
-      "company": "Agicap",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Cybersecurity Engineer"
     },
     "e4d1fadc759edaef": {
       "company": "Société Générale",
@@ -30042,11 +29801,6 @@
       "company": "NVIDIA",
       "first_seen": "2026-10-27T23:27:05.266498+00:00",
       "title": "Deep Learning Performance Architect New Grad"
-    },
-    "e8084d7845daf868": {
-      "company": "Webnet",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Développeur .Net H/F"
     },
     "e812510368133357": {
       "company": "TikTok",
@@ -30605,11 +30359,6 @@
       "first_seen": "2026-09-13T02:59:27.516987+00:00",
       "title": "Software Engineer I"
     },
-    "ed77c78a0a795f75": {
-      "company": "Dougs",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Software Engineer Fullstack - Compte Pro H/F"
-    },
     "ed78921bec6ff23a": {
       "company": "lesfurets",
       "first_seen": "2026-11-05T16:05:32.944172+00:00",
@@ -30645,11 +30394,6 @@
       "company": "SambaNova Systems",
       "first_seen": "2026-10-27T23:27:05.266498+00:00",
       "title": "Post-Silicon Validation Engineer New Grad"
-    },
-    "edb8c65201e9d464": {
-      "company": "AstraZeneca",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Supply Chain Packaging Systems Specialist"
     },
     "ede1fe8b6eef22d4": {
       "company": "Sopra Steria",
@@ -30800,11 +30544,6 @@
       "company": "YESWEHACK",
       "first_seen": "2026-11-17T19:35:09.130213+00:00",
       "title": "Développeur Backend Python"
-    },
-    "ef344c61e63b20c2": {
-      "company": "Novartis",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "Clinical Research Medical Advisor (CRMA)"
     },
     "ef3e4a8b691a7106": {
       "company": "Mistral Ai",
@@ -31030,11 +30769,6 @@
       "company": "Oracle",
       "first_seen": "2026-10-26T21:18:57.839615+00:00",
       "title": "New Grad 2027: Software Engineer, Oracle Cloud Infrastructure"
-    },
-    "f11be2cea800d08a": {
-      "company": "Mayflower",
-      "first_seen": "2026-09-05T14:31:15.355513+00:00",
-      "title": "QA Full-stack Engineer (Video Streaming)"
     },
     "f120a11bd7873fb6": {
       "company": "Accenture France",
@@ -31582,6 +31316,12 @@
       "first_seen": "2026-09-07T13:57:10.044343+00:00",
       "title": "Graduate Data Engineer"
     },
+    "f54a6b97fe5904d1": {
+      "ats_key": "gh:4695147005",
+      "company": "Astera Labs",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Product Quality Engineer"
+    },
     "f55003fa2917a53a": {
       "company": "TikTok",
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
@@ -32097,6 +31837,12 @@
       "company": "Gcore",
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
       "title": "Software Python Engineer (GPU Cloud)"
+    },
+    "f9d66744ecb1b4ee": {
+      "ats_key": "ashby:77547a64-219f-4ed1-8aad-461021514cdc",
+      "company": "Eyebot",
+      "first_seen": "2026-12-04T18:40:32.119057+00:00",
+      "title": "Junior Vision Engineer"
     },
     "f9d67aaecafc039c": {
       "company": "GLS France",
@@ -32755,11 +32501,6 @@
       "first_seen": "2026-10-01T17:15:27.331879+00:00",
       "title": "Cyber Security Engineer — Infrastructure & AI Platform Security (w/m/d)"
     },
-    "ff69e5e7a20e9b96": {
-      "company": "Spotify",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "C++ Engineer - Experience"
-    },
     "ff6eac161a48e515": {
       "company": "Plateforme des Données de Santé / Health Data Hub",
       "first_seen": "2026-11-02T19:08:06.208405+00:00",
@@ -32815,11 +32556,6 @@
       "company": "GitLab",
       "first_seen": "2026-10-27T13:55:09.451335+00:00",
       "title": "Intermediate Backend Engineer, Pipeline Authoring"
-    },
-    "ffd99236ad53894b": {
-      "company": "NTT DATA",
-      "first_seen": "2026-09-05T11:36:03.514197+00:00",
-      "title": "Junior Core Network Engineer"
     },
     "ffe6ecb6458f87aa": {
       "company": "Safran",
