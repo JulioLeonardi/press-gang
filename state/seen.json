@@ -376,6 +376,11 @@
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
       "title": "Systems Engineer 1"
     },
+    "02f90ca8ae98abcc": {
+      "company": "WINAMAX",
+      "first_seen": "2026-12-07T00:54:38.322368+00:00",
+      "title": "Développeur Back-End - Team Poker (H/F)"
+    },
     "0305369705b81d86": {
       "company": "Visa",
       "first_seen": "2026-09-17T14:39:13.296346+00:00",
@@ -4345,6 +4350,12 @@
       "company": "Bpifrance",
       "first_seen": "2026-09-24T13:09:01.062570+00:00",
       "title": "Data scientist risque TPE F/H"
+    },
+    "23590aa464e68712": {
+      "ats_key": "ashby:d64477e0-b805-4351-9151-1dcc048c3679",
+      "company": "Alan",
+      "first_seen": "2026-12-07T00:54:38.322368+00:00",
+      "title": "IT Engineer"
     },
     "236359ae9d76365e": {
       "company": "Cisco",
@@ -12347,6 +12358,11 @@
       "first_seen": "2026-10-01T17:15:27.331879+00:00",
       "title": "Revenue & Optimization Analyst"
     },
+    "6231a793a9beb8ac": {
+      "company": "TikTok",
+      "first_seen": "2026-12-07T00:54:38.322368+00:00",
+      "title": "Data Engineer Graduate"
+    },
     "623895afc2fe3cd0": {
       "company": "Nalo",
       "first_seen": "2026-10-20T13:17:51.199312+00:00",
@@ -16362,6 +16378,11 @@
       "first_seen": "2026-11-03T17:29:53.993274+00:00",
       "title": "Data Engineer (F/H)"
     },
+    "815db726a3e32f25": {
+      "company": "Oracle",
+      "first_seen": "2026-12-07T00:54:38.322368+00:00",
+      "title": "Site Reliability Engineer 1"
+    },
     "8168be3cec5d5bbb": {
       "company": "Microchip Technology",
       "first_seen": "2026-11-07T04:30:28.378933+00:00",
@@ -17661,6 +17682,12 @@
       "company": "ByteDance",
       "first_seen": "2026-11-14T01:15:02.992789+00:00",
       "title": "Research Scientist New Grad - Computational Imaging"
+    },
+    "8ab771020e76e995": {
+      "ats_key": "sr:744000147841209",
+      "company": "Wise",
+      "first_seen": "2026-12-07T00:54:38.322368+00:00",
+      "title": "Fullstack Engineer"
     },
     "8ac471a382a3a793": {
       "ats_key": "gh:8306323",
@@ -21483,6 +21510,12 @@
       "company": "1KOMMA5°",
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
       "title": "Data / BI Analyst - Operations (m/w/d)"
+    },
+    "a8fbf1129eaa12be": {
+      "ats_key": "gh:4967085101",
+      "company": "Nebius",
+      "first_seen": "2026-12-07T00:54:38.322368+00:00",
+      "title": "Site Reliability Engineer (SRE) - Early Talent"
     },
     "a91f4889a522f51d": {
       "ats_key": "sr:744000154447591",
@@ -25966,6 +25999,11 @@
       "first_seen": "2026-09-29T17:34:13.015457+00:00",
       "title": "HR Employee Data – French Speaker"
     },
+    "cad00926f7d43c38": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-07T00:54:38.322368+00:00",
+      "title": "Research Scientist - Physical AI - Foundation Models"
+    },
     "cadc3c828c859489": {
       "company": "ByteDance",
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
@@ -26905,6 +26943,11 @@
       "company": "SUEZ",
       "first_seen": "2026-11-25T17:46:31.272847+00:00",
       "title": "Graduate Expert – Hazardous waste activities – Technical Support Engineer"
+    },
+    "d25bae435c509af4": {
+      "company": "GlobalFoundries",
+      "first_seen": "2026-12-07T00:54:38.322368+00:00",
+      "title": "SoC Design Verification Engineer"
     },
     "d26a3ed10951d5ea": {
       "company": "Pennsylvania State University",
