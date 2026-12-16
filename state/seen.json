@@ -5565,6 +5565,12 @@
       "first_seen": "2026-11-12T01:17:18.776659+00:00",
       "title": "IT Helpdesk Specialist"
     },
+    "2fdf98ef332c3225": {
+      "ats_key": "gh:8468513",
+      "company": "Stripe",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Software Engineer, ProServ Operations"
+    },
     "2fe391281436b844": {
       "company": "Akvize",
       "first_seen": "2026-10-23T14:38:58.143135+00:00",
@@ -9288,6 +9294,11 @@
       "first_seen": "2026-10-23T14:38:58.143135+00:00",
       "title": "Intégrateur Devops - PostgreSQL (H/F)"
     },
+    "4fb78628a2683864": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Systems Software Engineer (Master's)"
+    },
     "4fe37e8f5d20ba25": {
       "company": "ByteDance",
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
@@ -10175,6 +10186,11 @@
       "company": "HelloFresh",
       "first_seen": "2026-12-03T16:16:06.723823+00:00",
       "title": "AI Video Creative (All Genders)"
+    },
+    "57c1f2c600d82a41": {
+      "company": "MARGO",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Programista .Net - Regular - Banking"
     },
     "57d8d583ad0db758": {
       "company": "La Sécurité Sociale",
@@ -15122,6 +15138,11 @@
       "first_seen": "2026-10-14T16:28:17.759792+00:00",
       "title": "Ingénieur Expert Infrastructure Cloud F/H"
     },
+    "81fcae706e0f4a1b": {
+      "company": "Nokia",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Senior Product Test Capability Engineer"
+    },
     "820e25ee9b1d4708": {
       "ats_key": "ashby:d039c0ef-ab36-4d40-bc5e-5c70295b2eb7",
       "company": "Openai",
@@ -16834,12 +16855,6 @@
       "company": "BlaBlaCar",
       "first_seen": "2026-10-24T14:14:03.842877+00:00",
       "title": "Confirmed Backend Engineer - Train"
-    },
-    "908cd970f7d3999e": {
-      "ats_key": "gh:8207750",
-      "company": "DRW",
-      "first_seen": "2026-09-17T03:17:06.381010+00:00",
-      "title": "Floor Trader"
     },
     "90999f66e79cd0e3": {
       "company": "HOVER",
@@ -18606,6 +18621,12 @@
       "first_seen": "2026-11-15T00:42:41.742372+00:00",
       "title": "Systematic Options Trader"
     },
+    "a032f9c7a5962105": {
+      "ats_key": "ashby:ff5b0060-3d47-4d4d-bbed-baef57e1a0d3",
+      "company": "Alan",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Data Engineer"
+    },
     "a03333bff260bd23": {
       "ats_key": "lever:71eb64a0-ce99-4166-8462-bad3901a967c",
       "company": "Spotify",
@@ -18876,11 +18897,6 @@
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
       "title": "Graduate FPGA Engineer"
     },
-    "a286f68203ded16d": {
-      "company": "LexisNexis Risk Solutions",
-      "first_seen": "2026-09-17T09:10:04.448376+00:00",
-      "title": "Software Engineer 1"
-    },
     "a28c23139f02ad9d": {
       "ats_key": "lever:4163de7b-bcdf-40e5-8df2-13d79461cda7",
       "company": "Datalab USA",
@@ -19142,6 +19158,11 @@
       "company": "mc2i",
       "first_seen": "2026-10-01T17:15:27.331879+00:00",
       "title": "Consultant Expérimenté Protection des Données & Privacy - H/F"
+    },
+    "a486082b0895f722": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Research Scientist New Grad - Autonomous Systems and Physical AI Research"
     },
     "a49e445f913ccb8d": {
       "company": "Action contre la Faim",
@@ -20945,11 +20966,6 @@
       "first_seen": "2026-11-01T21:39:19.541506+00:00",
       "title": "Ingénieur cybersécurité en IA"
     },
-    "b32b75117f426dab": {
-      "company": "Visa",
-      "first_seen": "2026-09-17T03:17:06.381010+00:00",
-      "title": "Associate Product Manager New Grad - Multiple Teams"
-    },
     "b33159acd28dfd03": {
       "ats_key": "lever:4c02d70f-bccd-42f6-b4c2-0b1d7a1d4a76",
       "company": "Scaleway",
@@ -21532,11 +21548,6 @@
       "company": "mc2i",
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
       "title": "Data Consultant - Brussels M/F"
-    },
-    "b7c4b783e6f912f5": {
-      "company": "Charles Schwab",
-      "first_seen": "2026-09-17T03:17:06.381010+00:00",
-      "title": "Senior Risk Analytics and Modeling Specialist"
     },
     "b7c870fc1cd25ab6": {
       "company": "Thales",
@@ -22585,6 +22596,11 @@
       "company": "Alan",
       "first_seen": "2026-10-27T23:27:05.266498+00:00",
       "title": "Fullstack Software Engineer (x/f/m) - Agentic Platform"
+    },
+    "c0209884775a1920": {
+      "company": "Fortinet",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Software Engineer"
     },
     "c022966a4fecb484": {
       "company": "NVIDIA",
@@ -23869,6 +23885,11 @@
       "company": "Akuna Capital",
       "first_seen": "2026-10-29T07:58:21.327775+00:00",
       "title": "Junior Quantitative Researcher"
+    },
+    "cb47caeb1de09adb": {
+      "company": "NTT DATA",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "QA & Testing Presales Expert - Brussels"
     },
     "cb4f5051671f6c8f": {
       "company": "Safran Aircraft Engines",
@@ -25463,6 +25484,11 @@
       "company": "SIMPLON",
       "first_seen": "2026-11-14T15:30:59.233929+00:00",
       "title": "Formateur.trice Data Analyst"
+    },
+    "d95902a0149c4aa8": {
+      "company": "TikTok",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Machine Learning Engineer Graduate - E-Commerce Content Recommendation - Generative & Large Recommendation Model"
     },
     "d959e22ca3cbf5f5": {
       "company": "AMD",
@@ -27271,6 +27297,12 @@
       "first_seen": "2026-10-13T20:03:04.574066+00:00",
       "title": "Ingénieur DevOps Kubernetes confirmé - H/F"
     },
+    "e9d60b27bc89b499": {
+      "ats_key": "ashby:f41d3ded-526b-49e2-9cad-21223b048161",
+      "company": "Old Mission",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Floor Trader New Grad"
+    },
     "e9ec9a498f8a67de": {
       "ats_key": "gh:5030567101",
       "company": "Helsing",
@@ -28611,6 +28643,12 @@
       "first_seen": "2026-11-24T14:30:34.874501+00:00",
       "title": "Audio Engineer (DSP & Audio Simulation)"
     },
+    "f6632104616faee0": {
+      "ats_key": "gh:7737124",
+      "company": "Stripe",
+      "first_seen": "2026-12-16T13:56:43.583636+00:00",
+      "title": "Product Manager New Grad"
+    },
     "f68db73ea6bfd5e8": {
       "company": "ByteDance",
       "first_seen": "2026-11-01T21:39:19.541506+00:00",
@@ -28708,11 +28746,6 @@
       "company": "Capgemini",
       "first_seen": "2026-10-09T16:56:17.185718+00:00",
       "title": "Data Analyst Supply Chain"
-    },
-    "f7cce946c9fd6cae": {
-      "company": "Applied Materials",
-      "first_seen": "2026-09-17T03:17:06.381010+00:00",
-      "title": "AI Materials Research Engineer"
     },
     "f7dd4a26f0205022": {
       "company": "Thales",
