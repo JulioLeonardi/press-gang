@@ -2723,11 +2723,6 @@
       "first_seen": "2026-10-31T14:59:24.817207+00:00",
       "title": "AI Talent Pool"
     },
-    "1784577cb6634cbc": {
-      "company": "Adobe",
-      "first_seen": "2026-09-17T23:53:25.538457+00:00",
-      "title": "Applied Scientist"
-    },
     "1784f7a3e732ac6b": {
       "ats_key": "sr:743999947840683",
       "company": "Kombo",
@@ -2915,11 +2910,6 @@
       "first_seen": "2026-09-27T12:42:23.504397+00:00",
       "title": "Ingénieur réseaux sécu (H/F)"
     },
-    "190eec55c769aa69": {
-      "company": "Micron Technology",
-      "first_seen": "2026-09-17T23:53:25.538457+00:00",
-      "title": "ASIC Digital Design Engineer New Grad"
-    },
     "191a4fe8a29c05f9": {
       "company": "Adobe",
       "first_seen": "2026-10-26T21:18:57.839615+00:00",
@@ -3006,6 +2996,11 @@
       "company": "NVIDIA",
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
       "title": "New Grad 2027: GPU PCIe and Boot Architect"
+    },
+    "1a2d3aebea675a15": {
+      "company": "Tesla",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "Reinforcement Learning Engineer - Whole Body Controls - Optimus"
     },
     "1a327084a1bb3440": {
       "company": "Orano",
@@ -5786,6 +5781,11 @@
       "company": "Accenture France",
       "first_seen": "2026-11-11T18:20:24.674534+00:00",
       "title": "Google data specialist F/H"
+    },
+    "3274742fb2ee6da6": {
+      "company": "Hewlett Packard Enterprise",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "AIOps Product Manager Graduate"
     },
     "327a5f3c57005c8f": {
       "company": "Capgemini",
@@ -14678,6 +14678,12 @@
       "first_seen": "2026-11-01T21:39:19.541506+00:00",
       "title": "Consultant Support Logiciel Hôtelier H/F"
     },
+    "7f38936f03c2b5b8": {
+      "ats_key": "gh:5240244007",
+      "company": "Tenstorrent",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "Field Application Engineer - AI Software & Hardware"
+    },
     "7f47a2211e26df54": {
       "company": "EDF",
       "first_seen": "2026-10-10T15:01:16.134799+00:00",
@@ -14985,6 +14991,11 @@
       "first_seen": "2026-10-20T13:17:51.199312+00:00",
       "title": "Architecte Cloud GCP (H/F)"
     },
+    "81c71573a113de02": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "Research Scientist - LLM and Foundation Model"
+    },
     "81ddf047303b7b01": {
       "company": "Tesla",
       "first_seen": "2026-10-13T05:20:25.786752+00:00",
@@ -15077,11 +15088,6 @@
       "company": "Kingfisher",
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
       "title": "Data Cloud Engineer"
-    },
-    "82b4878036e27f1d": {
-      "company": "NVIDIA",
-      "first_seen": "2026-09-17T23:53:25.538457+00:00",
-      "title": "AI Compiler Engineer New Grad"
     },
     "82ba5ae2697c1cb3": {
       "company": "Fermilab",
@@ -16291,6 +16297,11 @@
       "first_seen": "2026-12-04T09:05:22.796883+00:00",
       "title": "Product Manager ADAS - Advanced Safety Software and Systems"
     },
+    "8c88ca8c0562b44b": {
+      "company": "Hello Pomelo",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "Data Engineer (VIE Barcelone) – Fabric / Snowflake"
+    },
     "8c9157f242d2fe4f": {
       "ats_key": "ashby:f54b61ac-5744-40fc-93d0-fd74e67de4b5",
       "company": "Junction",
@@ -16998,6 +17009,11 @@
       "first_seen": "2026-11-22T23:11:15.294095+00:00",
       "title": "New Grad 2027: APX"
     },
+    "940a759ff7960d8c": {
+      "company": "Meta",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "ASIC Engineer - Performance Architecture and Modeling"
+    },
     "940ea129df92b79b": {
       "ats_key": "gh:4972262101",
       "company": "Helsing",
@@ -17434,6 +17450,11 @@
       "first_seen": "2026-10-15T13:54:17.199241+00:00",
       "title": "TEST ENGINEER H/F"
     },
+    "979068d62e17b72a": {
+      "company": "McDonald's",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "Software Engineer 1"
+    },
     "97a6dd25e3149cd2": {
       "company": "My Job Glasses",
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
@@ -17453,6 +17474,12 @@
       "company": "Capgemini",
       "first_seen": "2026-11-08T15:45:38.431706+00:00",
       "title": "Data Analyst Supply Chain"
+    },
+    "97cfdbbe9ea23519": {
+      "ats_key": "sr:744000167532719",
+      "company": "Arista Networks",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "Hardware Design Engineer - High Speed Networking"
     },
     "97d933be8eb9ec2b": {
       "company": "Thales",
@@ -17690,6 +17717,12 @@
       "company": "Atlassian",
       "first_seen": "2026-09-25T00:17:56.134838+00:00",
       "title": "Machine Learning Engineer"
+    },
+    "9a1c05b4c0082aec": {
+      "ats_key": "gh:5240240007",
+      "company": "Tenstorrent",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "Field Application Engineer - AI Software & Hardware"
     },
     "9a20c3e666ed0d4b": {
       "company": "Thales",
@@ -22941,11 +22974,6 @@
       "first_seen": "2026-10-19T05:41:16.628173+00:00",
       "title": "VLSI Engineer 1"
     },
-    "c562a53c063f3d88": {
-      "company": "Cleveland Clinic",
-      "first_seen": "2026-09-17T23:53:25.538457+00:00",
-      "title": "Software Developer 1"
-    },
     "c5637c60a22c31cb": {
       "company": "Adobe",
       "first_seen": "2026-09-25T00:17:56.134838+00:00",
@@ -24359,6 +24387,11 @@
       "company": "NTT DATA",
       "first_seen": "2026-11-26T19:57:46.827855+00:00",
       "title": "OT Security Consultant"
+    },
+    "d197f329300fd50a": {
+      "company": "Hewlett Packard Enterprise",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "Embedded Software Developer"
     },
     "d1b35ee8f2cc2098": {
       "company": "Hewlett Packard Enterprise",
@@ -28009,15 +28042,16 @@
       "first_seen": "2026-11-06T18:50:43.167253+00:00",
       "title": "Consulting Engineer"
     },
-    "f30da2f23966368b": {
-      "company": "Toyota",
-      "first_seen": "2026-09-17T23:53:25.538457+00:00",
-      "title": "Associate SAP Data Analyst - Data and Analytics"
-    },
     "f320dfbd80c20d3a": {
       "company": "Ministère de l'Intérieur",
       "first_seen": "2026-10-04T15:07:17.071664+00:00",
       "title": "PN ANFSI 92 - Leader technique développement web"
+    },
+    "f3222aa5927c6434": {
+      "ats_key": "ashby:90aec002-864d-4b4b-95a9-07ce42cff287",
+      "company": "Edited",
+      "first_seen": "2026-12-17T02:59:07.660389+00:00",
+      "title": "AI Data Engineer"
     },
     "f3255404e5bbb6ad": {
       "company": "ByteDance",
@@ -28853,11 +28887,6 @@
       "company": "AstraZeneca",
       "first_seen": "2026-10-02T15:20:22.219515+00:00",
       "title": "Thesis Work, 60 Credits - Development of Multiplex Virtual Cell Classification from Conventional Histological Stains for the Assessment of Respiratory and Immune-Mediated Disease Indications"
-    },
-    "facb47365141a3b0": {
-      "company": "Micron Technology",
-      "first_seen": "2026-09-17T23:53:25.538457+00:00",
-      "title": "AI Infrastructure & HBM Architecture Engineer New Grad"
     },
     "facc6342a8c36bc0": {
       "company": "Hermès",
