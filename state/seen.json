@@ -564,11 +564,6 @@
       "first_seen": "2026-11-14T20:23:05.371721+00:00",
       "title": "Senior Design Engineer"
     },
-    "049d9538067353e1": {
-      "company": "Qualcomm",
-      "first_seen": "2026-09-18T08:43:12.968488+00:00",
-      "title": "Machine Learning Compiler Engineer - Machine Learning Engineering"
-    },
     "04a3f2819e637d9f": {
       "company": "Sopra Steria",
       "first_seen": "2026-11-01T21:39:19.541506+00:00",
@@ -2632,12 +2627,6 @@
       "company": "ByteDance",
       "first_seen": "2026-11-14T20:23:05.371721+00:00",
       "title": "Research Scientist Vision Foundation Model - Seed"
-    },
-    "16bb18452c614f8c": {
-      "ats_key": "gh:8212508",
-      "company": "Stripe",
-      "first_seen": "2026-09-18T03:03:26.302869+00:00",
-      "title": "Software Engineer - Early Career - Immediate Start"
     },
     "16bbde45a1788538": {
       "ats_key": "sr:744000159554480",
@@ -17117,6 +17106,11 @@
       "first_seen": "2026-11-07T04:30:28.378933+00:00",
       "title": "ASIC DFT Engineer I"
     },
+    "94b46c8bdb216013": {
+      "company": "Apple",
+      "first_seen": "2026-12-17T09:32:56.972396+00:00",
+      "title": "AI and Machine Learning Resident - Siri Speech"
+    },
     "94b7bfa57a442913": {
       "company": "Argonne National Laboratory",
       "first_seen": "2026-11-18T19:56:01.370195+00:00",
@@ -19028,11 +19022,6 @@
       "company": "Legora",
       "first_seen": "2026-11-24T14:30:34.874501+00:00",
       "title": "Software Engineer - Platform Team"
-    },
-    "a4b1d55e53b4a03a": {
-      "company": "Fortinet",
-      "first_seen": "2026-09-18T03:03:26.302869+00:00",
-      "title": "Software Development Engineer - Gui"
     },
     "a4bb0a2df35735f2": {
       "company": "Merck",
@@ -28971,11 +28960,6 @@
       "company": "Sharp DX (ex Apsia)",
       "first_seen": "2026-10-07T17:12:55.364544+00:00",
       "title": "Consultant(e) Chef de projet ERP (H/F)"
-    },
-    "fc1c6ae5c2c5ae98": {
-      "company": "Citadel Securities",
-      "first_seen": "2026-09-18T03:03:26.302869+00:00",
-      "title": "Quantitative Researcher"
     },
     "fc2dd940a8e143fb": {
       "company": "Salesforce",
