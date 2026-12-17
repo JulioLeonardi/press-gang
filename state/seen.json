@@ -1346,6 +1346,11 @@
       "first_seen": "2026-11-09T18:15:25.588891+00:00",
       "title": "Data Engineer (Growth Team)"
     },
+    "0b0595eb9bdc8c6a": {
+      "company": "Micron Technology",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "AI Engineer New Grad"
+    },
     "0b11d03e8474a541": {
       "company": "B-HIVE",
       "first_seen": "2026-11-14T15:30:59.233929+00:00",
@@ -1513,6 +1518,11 @@
       "first_seen": "2026-10-28T16:57:36.917107+00:00",
       "title": "Design Verification Engineer, Automotive Robotics"
     },
+    "0c6d1c931d6c9fce": {
+      "company": "Sherwin-Williams",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Associate Full Stack Application Developer - Industrial Automation"
+    },
     "0c8bd55ae9d4b504": {
       "company": "EY",
       "first_seen": "2026-10-13T20:03:04.574066+00:00",
@@ -1630,6 +1640,12 @@
       "company": "La Sécurité Sociale",
       "first_seen": "2026-09-28T18:24:37.036956+00:00",
       "title": "Gestionnaire Infrastructures Matériel et Logiciel (IML)"
+    },
+    "0da0240abfd420e4": {
+      "ats_key": "gh:4976988101",
+      "company": "Nebius",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Forward Deployed Engineer, Physical AI Infrastructure"
     },
     "0da0b92d48931225": {
       "ats_key": "ashby:e522c734-6e4e-4d69-80c1-d09d5144eab4",
@@ -3247,6 +3263,11 @@
       "company": "JPMorganChase",
       "first_seen": "2026-10-27T01:05:06.078868+00:00",
       "title": "Software Engineer Program"
+    },
+    "1c9813fbe5c52d60": {
+      "company": "Nike",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Software Engineer 1"
     },
     "1ca2e97ec0dcbf3c": {
       "company": "Sopra Steria",
@@ -4896,6 +4917,11 @@
       "company": "GlobalFoundries",
       "first_seen": "2026-10-23T14:38:58.143135+00:00",
       "title": "Device Engineer - ULP CMOS"
+    },
+    "2a7ebf8aeca7737e": {
+      "company": "Amazon",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Software Development Engineer - SoC HAL"
     },
     "2a87bada2c559630": {
       "company": "Volta software",
@@ -8861,6 +8887,12 @@
       "company": "MSX International",
       "first_seen": "2026-11-05T16:05:32.944172+00:00",
       "title": "Automotive Technical Support Engineer – German Speaking"
+    },
+    "4d4e0b0e8f6fd4c6": {
+      "ats_key": "sr:744000167681699",
+      "company": "Renesas Electronics",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Associate Validation Engineer"
     },
     "4d4e0bce7da4dbbb": {
       "company": "NVIDIA",
@@ -16892,6 +16924,11 @@
       "first_seen": "2026-11-13T04:56:20.202458+00:00",
       "title": "Backend Software Engineer Graduate - Data Lifecycle Management"
     },
+    "935070777d9a47a8": {
+      "company": "GlobalFoundries",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "RF Technology Development Device Engineer New Grad"
+    },
     "9357ddb7c5dcf993": {
       "company": "ByteDance",
       "first_seen": "2026-11-14T20:23:05.371721+00:00",
@@ -17767,6 +17804,11 @@
       "first_seen": "2026-11-28T03:03:26.542242+00:00",
       "title": "Software Developer - Fina..."
     },
+    "9b2550bbd225a115": {
+      "company": "University of Texas at Austin",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Student Data Analyst"
+    },
     "9b2b0c198778fc02": {
       "company": "Capgemini",
       "first_seen": "2026-11-05T16:05:32.944172+00:00",
@@ -18342,12 +18384,6 @@
       "company": "Citadel Securities",
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
       "title": "Quantitative AI Technical Staff"
-    },
-    "9fc39f7abc70459e": {
-      "ats_key": "gh:8174984",
-      "company": "Stripe",
-      "first_seen": "2026-09-18T17:27:46.753478+00:00",
-      "title": "Security Engineer, ACE"
     },
     "9fc46f1e8066b1f0": {
       "company": "ByteDance",
@@ -20143,6 +20179,12 @@
       "first_seen": "2026-10-23T03:15:46.989626+00:00",
       "title": "New Grad 2027: Software Engineer"
     },
+    "ae21ccd8a75a50ef": {
+      "ats_key": "personio:2800467",
+      "company": "Twaice",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Full-Stack Software Engineer (m/f/d)"
+    },
     "ae456f222efdd8e8": {
       "company": "Citi",
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
@@ -21166,6 +21208,11 @@
       "company": "Mistral Ai",
       "first_seen": "2026-11-26T19:57:46.827855+00:00",
       "title": "AI Deployment Strategist"
+    },
+    "b67dbf20a681a8c5": {
+      "company": "NTT DATA",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Technical Project Leader – ServiceNow"
     },
     "b69a7d075304d6b1": {
       "company": "VINCI Construction",
@@ -22856,6 +22903,11 @@
       "first_seen": "2026-09-25T00:17:56.134838+00:00",
       "title": "Machine Learning Engineer New Grad"
     },
+    "c56fddd1ed9682b7": {
+      "company": "Amazon",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Formal Verification Engineer"
+    },
     "c5884375ee1c6b2c": {
       "ats_key": "gh:8181183003",
       "company": "Affirm",
@@ -23302,6 +23354,12 @@
       "company": "Grafana Labs",
       "first_seen": "2026-09-26T09:03:43.620175+00:00",
       "title": "Solutions Engineer | France | Remote"
+    },
+    "c91b5340c7bc36b6": {
+      "ats_key": "gh:4966818101",
+      "company": "JetBrains",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Release Engineer"
     },
     "c91ca931d38dc6a5": {
       "company": "Intel",
@@ -25630,6 +25688,11 @@
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
       "title": "Machine Learning Engineer New Grad - Recommendation"
     },
+    "dd4fc3da1a8f0c8d": {
+      "company": "Ambiq",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Digital Verification Engineer"
+    },
     "dd537366642ccd45": {
       "company": "The Adecco Group",
       "first_seen": "2026-11-05T16:05:32.944172+00:00",
@@ -25755,6 +25818,11 @@
       "company": "Veeva Systems",
       "first_seen": "2026-11-16T17:53:32.824424+00:00",
       "title": "Associate Software Engineer"
+    },
+    "de9e9eea92bb925f": {
+      "company": "Honeywell Aerospace",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "Software Engineer 1"
     },
     "decd162d378f2c90": {
       "company": "Groupe SII",
@@ -27466,6 +27534,12 @@
       "company": "Chateauform'",
       "first_seen": "2026-10-15T13:54:17.199241+00:00",
       "title": "Responsable SIRH et Data RH (F/H/NB)"
+    },
+    "efaec4cbf0961d4b": {
+      "ats_key": "lever:8f6a3de6-0956-4a7d-8f0a-ddf363b5b153",
+      "company": "Agicap",
+      "first_seen": "2026-12-17T20:55:55.152654+00:00",
+      "title": "AI Software Engineer (Forward Deployed Engineer)"
     },
     "efc008dd51237fc0": {
       "company": "Tesla",
