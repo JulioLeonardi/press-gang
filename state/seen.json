@@ -3647,6 +3647,12 @@
       "first_seen": "2026-12-09T21:59:50.603522+00:00",
       "title": "Software Engineer - Career Accelerator Program"
     },
+    "20554b7f89a078d7": {
+      "ats_key": "gh:8174984",
+      "company": "Stripe",
+      "first_seen": "2026-12-18T00:11:47.633339+00:00",
+      "title": "Security Engineer, ACE"
+    },
     "20563e89db5baa2e": {
       "ats_key": "gh:8881612002",
       "company": "Duolingo",
@@ -4801,6 +4807,11 @@
       "company": "N26",
       "first_seen": "2026-11-11T18:20:24.674534+00:00",
       "title": "Site Reliability Engineer - Data Platform"
+    },
+    "299da284a831cedf": {
+      "company": "Tyson Foods",
+      "first_seen": "2026-12-18T00:11:47.633339+00:00",
+      "title": "Data Engineer 1"
     },
     "29a4cc9b089bc5ad": {
       "company": "Broadcom",
@@ -9671,11 +9682,6 @@
       "company": "TikTok",
       "first_seen": "2026-10-27T01:05:06.078868+00:00",
       "title": "New Grad 2027: Data Engineer, Data Platform Global Live"
-    },
-    "543876834b015233": {
-      "company": "Applied Materials",
-      "first_seen": "2026-09-18T22:59:33.511266+00:00",
-      "title": "Algorithm Developer 2"
     },
     "545d57f067a07a50": {
       "company": "NTT DATA",
@@ -15789,6 +15795,11 @@
       "first_seen": "2026-10-21T01:14:55.692905+00:00",
       "title": "AI Performance Engineer New Grad"
     },
+    "88f92160396b4416": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-18T00:11:47.633339+00:00",
+      "title": "New Grad 2027: Software Verification Engineer"
+    },
     "89008e840e0cd7eb": {
       "company": "Thales",
       "first_seen": "2026-09-23T18:13:59.755666+00:00",
@@ -18055,11 +18066,6 @@
       "company": "NUMSPOT",
       "first_seen": "2026-10-14T16:28:17.759792+00:00",
       "title": "Solution Engineer (H/F) — Cloud de Confiance"
-    },
-    "9ce6e7905396b19b": {
-      "company": "Micron Technology",
-      "first_seen": "2026-09-18T22:59:33.511266+00:00",
-      "title": "Memory System Architect New Grad - HBM Generative AI"
     },
     "9ce83b94d02dfc6e": {
       "company": "Bristol Myers Squibb",
@@ -22466,6 +22472,11 @@
       "first_seen": "2026-11-11T18:20:24.674534+00:00",
       "title": "Consultant Fullstack JS F/H"
     },
+    "c15b85d2b4a4db32": {
+      "company": "Avnet",
+      "first_seen": "2026-12-18T00:11:47.633339+00:00",
+      "title": "Digital Associate"
+    },
     "c16fdca342726aff": {
       "company": "Capgemini",
       "first_seen": "2026-09-20T13:55:15.459335+00:00",
@@ -26398,11 +26409,6 @@
       "company": "Capgemini",
       "first_seen": "2026-10-13T20:03:04.574066+00:00",
       "title": "Ingénieure / Ingénieur Logiciel Junior"
-    },
-    "e3985e5118b1a0fa": {
-      "company": "Chewy",
-      "first_seen": "2026-09-18T22:59:33.511266+00:00",
-      "title": "Category Analyst New Grad"
     },
     "e39f8eb4bcc2ec7f": {
       "company": "BNP Paribas Real Estate",
