@@ -1296,6 +1296,12 @@
       "first_seen": "2026-10-21T01:14:55.692905+00:00",
       "title": "Alternative Data Management Analyst"
     },
+    "0aba54d4b52832eb": {
+      "ats_key": "sr:3743990017533636",
+      "company": "Harvard University",
+      "first_seen": "2026-12-18T18:37:22.442713+00:00",
+      "title": "Strategic Analytics Fellow"
+    },
     "0adf92994bbdea58": {
       "company": "Pennsylvania State University",
       "first_seen": "2026-10-24T00:14:48.514295+00:00",
@@ -1853,6 +1859,12 @@
       "company": "Accenture",
       "first_seen": "2026-12-04T09:05:22.796883+00:00",
       "title": "Associate Software Engineer - Pega"
+    },
+    "0f390ff0dd30f1b5": {
+      "ats_key": "sr:744000150342159",
+      "company": "Gcore",
+      "first_seen": "2026-12-18T18:37:22.442713+00:00",
+      "title": "Software Golang Engineer (Kubernetes)"
     },
     "0f3f975ab07654d3": {
       "company": "TikTok",
@@ -4423,12 +4435,6 @@
       "company": "Nebius",
       "first_seen": "2026-12-08T09:42:56.251761+00:00",
       "title": "Application Integration Developer"
-    },
-    "26e4ce5421b5927b": {
-      "ats_key": "gh:4940602101",
-      "company": "Ledgy",
-      "first_seen": "2026-09-19T15:18:19.555826+00:00",
-      "title": "Mid-Level Software Engineer"
     },
     "26eec4d771669c1c": {
       "company": "AXA Climate",
@@ -7404,12 +7410,6 @@
       "first_seen": "2026-10-04T02:21:37.502125+00:00",
       "title": "HPC Software Engineer"
     },
-    "415357f57c87b329": {
-      "ats_key": "gh:4940601101",
-      "company": "Ledgy",
-      "first_seen": "2026-09-19T15:18:19.555826+00:00",
-      "title": "Mid-Level Software Engineer"
-    },
     "41540a66c06fb90c": {
       "company": "Hewlett Packard Enterprise",
       "first_seen": "2026-12-07T09:24:28.798675+00:00",
@@ -8793,12 +8793,6 @@
       "company": "NVIDIA",
       "first_seen": "2026-10-28T21:33:13.635701+00:00",
       "title": "New Grad 2027: ASIC Design Engineer"
-    },
-    "4d5a47291c25e4bc": {
-      "ats_key": "gh:4940605101",
-      "company": "Ledgy",
-      "first_seen": "2026-09-19T15:18:19.555826+00:00",
-      "title": "Mid-Level Software Engineer"
     },
     "4d5c8fce9666e085": {
       "company": "B-HIVE",
@@ -15280,11 +15274,6 @@
       "first_seen": "2026-10-16T15:10:32.005909+00:00",
       "title": "Architecte Cloud GCP (H/F)"
     },
-    "86540d5e39c834e5": {
-      "company": "Deloitte",
-      "first_seen": "2026-09-19T15:18:19.555826+00:00",
-      "title": "Data & AI Solutions Engineering Analyst - Consultative Offerings"
-    },
     "86649ac22c34dc46": {
       "company": "NextEra Energy",
       "first_seen": "2026-09-30T01:01:34.000841+00:00",
@@ -16150,12 +16139,6 @@
       "first_seen": "2026-11-07T17:22:52.121070+00:00",
       "title": "Design Authority Solution Logiciel - Equipement Charge Utile Telecom - F/H"
     },
-    "8d513c4fb4b81b37": {
-      "ats_key": "gh:4327973101",
-      "company": "Helsing",
-      "first_seen": "2026-09-19T15:18:19.555826+00:00",
-      "title": "Systems Engineer - Land"
-    },
     "8d5f667f1980c83c": {
       "company": "Salesforce",
       "first_seen": "2026-10-20T13:17:51.199312+00:00",
@@ -16786,6 +16769,11 @@
       "company": "Gcore",
       "first_seen": "2026-10-17T11:20:14.802850+00:00",
       "title": "DevOps Engineer/SRE (Cloud IaaS)"
+    },
+    "941d5a73fa98fea1": {
+      "company": "MDA Space",
+      "first_seen": "2026-12-18T18:37:22.442713+00:00",
+      "title": "Geospatial Solution Operator"
     },
     "941dc1f1d2603e96": {
       "company": "Open",
@@ -17480,11 +17468,6 @@
       "company": "AbbVie",
       "first_seen": "2026-10-12T23:27:46.490107+00:00",
       "title": "Associate Engineer - Technology 1"
-    },
-    "9a275059546dc0c3": {
-      "company": "Micron Technology",
-      "first_seen": "2026-09-19T15:18:19.555826+00:00",
-      "title": "Design Engineer New Grad"
     },
     "9a29012598aad27b": {
       "company": "Amazon",
@@ -20128,11 +20111,6 @@
       "company": "Thales",
       "first_seen": "2026-09-26T14:03:24.878236+00:00",
       "title": "Data Security and Encryption Engineer"
-    },
-    "afcd0581d4b25bd1": {
-      "company": "Thales",
-      "first_seen": "2026-09-19T15:18:19.555826+00:00",
-      "title": "Project Quality Assurance (PA) (m/f)"
     },
     "afced896785d2848": {
       "ats_key": "gh:8244723",
@@ -24774,11 +24752,6 @@
       "company": "TikTok",
       "first_seen": "2026-11-01T11:39:12.374969+00:00",
       "title": "New Grad 2027: Backend Software Engineer (Trust & Safety)"
-    },
-    "d83956c8e604fed0": {
-      "company": "MSX International",
-      "first_seen": "2026-09-19T15:18:19.555826+00:00",
-      "title": "Technical Helpdesk Engineer"
     },
     "d83a11cc58601fa6": {
       "company": "NVIDIA",
