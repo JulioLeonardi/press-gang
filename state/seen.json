@@ -6435,6 +6435,11 @@
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
       "title": "Confirmed Data Engineer – Interop (f/h/n)"
     },
+    "38b42f59bfdf76a3": {
+      "company": "Johnson Controls",
+      "first_seen": "2026-12-18T22:37:10.706526+00:00",
+      "title": "Nextgen Software Engineer"
+    },
     "38bf9017f0a6b05e": {
       "company": "Microsoft",
       "first_seen": "2026-10-03T00:07:52.942699+00:00",
@@ -7728,6 +7733,11 @@
       "company": "Hewlett Packard Enterprise",
       "first_seen": "2026-10-06T11:45:21.196040+00:00",
       "title": "Software Engineer New Grad"
+    },
+    "441d23b014e1b730": {
+      "company": "Micron Technology",
+      "first_seen": "2026-12-18T22:37:10.706526+00:00",
+      "title": "AI Engineer"
     },
     "4430c0ff17d79c01": {
       "company": "Groupe Figaro",
@@ -12688,6 +12698,11 @@
       "first_seen": "2026-10-11T16:31:36.778015+00:00",
       "title": "Architecte Cloud Data GCP - CCOE - France"
     },
+    "6fe2ca9c60829691": {
+      "company": "Fortinet",
+      "first_seen": "2026-12-18T22:37:10.706526+00:00",
+      "title": "Software Engineer – Cloud Platform (FortiSIEM)"
+    },
     "6fe343843051e660": {
       "company": "Diabolocom",
       "first_seen": "2026-10-31T14:59:24.817207+00:00",
@@ -16139,6 +16154,12 @@
       "first_seen": "2026-11-07T17:22:52.121070+00:00",
       "title": "Design Authority Solution Logiciel - Equipement Charge Utile Telecom - F/H"
     },
+    "8d513c4fb4b81b37": {
+      "ats_key": "gh:4327973101",
+      "company": "Helsing",
+      "first_seen": "2026-12-18T22:37:10.706526+00:00",
+      "title": "Systems Engineer - Land"
+    },
     "8d5f667f1980c83c": {
       "company": "Salesforce",
       "first_seen": "2026-10-20T13:17:51.199312+00:00",
@@ -19089,6 +19110,11 @@
       "first_seen": "2026-11-14T20:23:05.371721+00:00",
       "title": "Research Scientist in Multimodal Interaction and World Model – Graduates - Seed"
     },
+    "a772019ac32d0090": {
+      "company": "Dell Technologies",
+      "first_seen": "2026-12-18T22:37:10.706526+00:00",
+      "title": "Applied Data Scientist - User Insights"
+    },
     "a77853185c8a670f": {
       "company": "Thales",
       "first_seen": "2026-10-18T14:16:50.953537+00:00",
@@ -20318,6 +20344,11 @@
       "company": "NVIDIA",
       "first_seen": "2026-12-12T11:41:30.132559+00:00",
       "title": "ASIC Physical Design and Timing Engineer New Grad"
+    },
+    "b1b7a1476447c19b": {
+      "company": "Mastercard",
+      "first_seen": "2026-12-18T22:37:10.706526+00:00",
+      "title": "Software Engineer 1"
     },
     "b1c1d1b37b084716": {
       "company": "SAHAR",
@@ -27927,6 +27958,11 @@
       "company": "L'Atelier",
       "first_seen": "2026-10-27T13:55:09.451335+00:00",
       "title": "Consultant(e) Fonctionnel(le) Dynamics 365 F&O - Freelance (H/F)"
+    },
+    "f5bf0ee1f8365446": {
+      "company": "Procter & Gamble",
+      "first_seen": "2026-12-18T22:37:10.706526+00:00",
+      "title": "Data Engineer"
     },
     "f5c36169c05ec50b": {
       "company": "ISAGRI",
