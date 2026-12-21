@@ -1191,11 +1191,6 @@
       "first_seen": "2026-10-15T13:54:17.199241+00:00",
       "title": "Ingénieur Cloud public H/F"
     },
-    "09ddd71c237f0e56": {
-      "company": "AstraZeneca",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Workforce Data Specialist - French"
-    },
     "09e663e54b2d5aa2": {
       "ats_key": "gh:5026027101",
       "company": "Nebius",
@@ -1690,11 +1685,6 @@
       "company": "Duke Energy",
       "first_seen": "2026-10-12T23:27:46.490107+00:00",
       "title": "Associate Software Engineer - iGrid"
-    },
-    "0e2e091bf14a3904": {
-      "company": "eXalt",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Data engineer Azure Databricks"
     },
     "0e3119c7e1a1e456": {
       "company": "Safran Aircraft Engines",
@@ -2879,11 +2869,6 @@
       "company": "Tarmac Technologies",
       "first_seen": "2026-09-24T13:09:01.062570+00:00",
       "title": "Analytics Engineer - CDI"
-    },
-    "19a8b073e7069e2a": {
-      "company": "Bpifrance",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Chargé de mission Adoption de l'IA des clients PME-ETI F/H"
     },
     "19aed30da352acd6": {
       "company": "Pyl.tech",
@@ -5914,12 +5899,6 @@
       "company": "Sierra Space",
       "first_seen": "2026-10-08T02:27:58.454985+00:00",
       "title": "Software Engineer 1 - DevOps / DevSecOps"
-    },
-    "34f1fa94e1514623": {
-      "ats_key": "gh:8220473",
-      "company": "Datadog",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Developer Advocate - Service Management EMEA"
     },
     "350cfbc4e212f137": {
       "company": "Tesla",
@@ -9128,11 +9107,6 @@
       "first_seen": "2026-10-20T13:17:51.199312+00:00",
       "title": "Software Engineering SMTS"
     },
-    "51766cce598bc7d4": {
-      "company": "Capgemini",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Responsable de projet IT"
-    },
     "517c568c6ea52c57": {
       "company": "NVIDIA",
       "first_seen": "2026-10-19T22:50:41.665169+00:00",
@@ -11347,11 +11321,6 @@
       "first_seen": "2026-10-06T17:52:31.595856+00:00",
       "title": "Architecte logiciel F/H"
     },
-    "6666f62bae2a00ee": {
-      "company": "Capgemini",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Architecte Craft / Logiciel"
-    },
     "666b89d0e121ef76": {
       "company": "Mayo Clinic",
       "first_seen": "2026-11-26T01:30:36.620281+00:00",
@@ -12834,11 +12803,6 @@
       "company": "Deliveryhero",
       "first_seen": "2026-10-29T15:05:02.806317+00:00",
       "title": "System Administrator"
-    },
-    "733d66ebfd829005": {
-      "company": "Capgemini",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Architecte Cloud"
     },
     "733f09e6ea430bbb": {
       "company": "CS",
@@ -14724,6 +14688,12 @@
       "company": "Stryker",
       "first_seen": "2026-09-30T01:01:34.000841+00:00",
       "title": "Electrical Design Engineer"
+    },
+    "83981933b0bf4364": {
+      "ats_key": "gh:4981139101",
+      "company": "Kinexon",
+      "first_seen": "2026-12-21T00:09:51.973491+00:00",
+      "title": "Embedded Test Engineer (m/f/d)"
     },
     "8399252253fa6e7e": {
       "company": "Texas A&M University System",
@@ -19360,11 +19330,6 @@
       "first_seen": "2026-11-19T01:43:39.152477+00:00",
       "title": "Data Scientist"
     },
-    "abe462af6286d374": {
-      "company": "MARGO",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Commando C# – Front Office | Practice Capital Market Technologies MARGO"
-    },
     "abf5ae801aecb626": {
       "company": "TikTok",
       "first_seen": "2026-11-23T17:18:01.592875+00:00",
@@ -20439,6 +20404,11 @@
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
       "title": "Associate Application Engineer"
     },
+    "b4dd8c9eb7aed796": {
+      "company": "AMD",
+      "first_seen": "2026-12-21T00:09:51.973491+00:00",
+      "title": "GPU Performance Engineer – AI Kernels"
+    },
     "b4de35b2a4110525": {
       "company": "Lemon Learning",
       "first_seen": "2026-09-23T13:19:37.655268+00:00",
@@ -20510,11 +20480,6 @@
       "company": "Second Brain",
       "first_seen": "2026-10-12T16:28:51.195793+00:00",
       "title": "Junior Backend Engineer — LLM & Agentic Systems"
-    },
-    "b5a7ee5e2778449c": {
-      "company": "MARGO",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Développeur C++ - Front Office |  Practice SE MARGO"
     },
     "b5bb873748aa07f1": {
       "ats_key": "gh:8010298003",
@@ -22971,6 +22936,12 @@
       "first_seen": "2026-10-15T13:54:17.199241+00:00",
       "title": "Data Engineer H/F"
     },
+    "cb05539df3e7156b": {
+      "ats_key": "gh:4981137101",
+      "company": "Kinexon",
+      "first_seen": "2026-12-21T00:09:51.973491+00:00",
+      "title": "Manufacturing Engineer (m/f/d) Embedded Systems"
+    },
     "cb2f7a4355ab7d90": {
       "ats_key": "sr:744000152947419",
       "company": "ServiceNow",
@@ -23350,11 +23321,6 @@
       "company": "General Motors",
       "first_seen": "2026-12-09T21:59:50.603522+00:00",
       "title": "Machine Learning Systems Engineer - Data Labeling Engineering"
-    },
-    "cee125376564f380": {
-      "company": "MARGO",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Développeur Java |  Practice SE MARGO"
     },
     "cef6ff2693b7a015": {
       "ats_key": "personio:2761671",
@@ -23922,11 +23888,6 @@
       "company": "Amazon",
       "first_seen": "2026-10-22T11:06:35.877691+00:00",
       "title": "Robotics Embedded Software Development Engineer"
-    },
-    "d46f518b3b833811": {
-      "company": "Capgemini",
-      "first_seen": "2026-09-21T21:40:54.382063+00:00",
-      "title": "Architecte Data"
     },
     "d4730d812ad6331d": {
       "company": "Safran",
