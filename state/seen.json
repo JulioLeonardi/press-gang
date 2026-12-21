@@ -1686,6 +1686,11 @@
       "first_seen": "2026-10-12T23:27:46.490107+00:00",
       "title": "Associate Software Engineer - iGrid"
     },
+    "0e2e091bf14a3904": {
+      "company": "eXalt",
+      "first_seen": "2026-12-21T06:50:12.033862+00:00",
+      "title": "Data engineer Azure Databricks"
+    },
     "0e3119c7e1a1e456": {
       "company": "Safran Aircraft Engines",
       "first_seen": "2026-10-03T11:32:21.660547+00:00",
@@ -4067,11 +4072,6 @@
       "first_seen": "2026-09-27T12:42:23.504397+00:00",
       "title": "Developpeur Back-End AI/LLM H/F"
     },
-    "2492b2e3e39518bd": {
-      "company": "NVIDIA",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Compiler Engineer - Agentic Compilation Systems"
-    },
     "2495fb92972635fe": {
       "company": "Wake It Up",
       "first_seen": "2026-10-19T18:58:32.864665+00:00",
@@ -5688,11 +5688,6 @@
       "first_seen": "2026-11-17T19:35:09.130213+00:00",
       "title": "RF Research Engineer F/M"
     },
-    "33724b37ff40ffc8": {
-      "company": "ViaSat",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Systems Test Engineer"
-    },
     "33755026d136fa7f": {
       "company": "Wells Fargo",
       "first_seen": "2026-09-30T19:47:46.055690+00:00",
@@ -6969,11 +6964,6 @@
       "company": "Microsoft",
       "first_seen": "2026-11-03T01:58:34.435897+00:00",
       "title": "Software Engineering IC2"
-    },
-    "3e4d384c3e8776bc": {
-      "company": "State Street",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Software Engineer Junior - REST API Development - Officer"
     },
     "3e568c0358c87902": {
       "company": "Stantec",
@@ -10920,12 +10910,6 @@
       "first_seen": "2026-11-06T18:50:43.167253+00:00",
       "title": "IT Support Engineer"
     },
-    "6280389995eac16e": {
-      "ats_key": "sr:744000150727429",
-      "company": "Renesas Electronics",
-      "first_seen": "2026-09-22T00:34:03.410404+00:00",
-      "title": "Associate Reliability Engineer"
-    },
     "6282c2f072a22472": {
       "company": "Garmin",
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
@@ -11330,11 +11314,6 @@
       "company": "Hublo",
       "first_seen": "2026-11-06T18:50:43.167253+00:00",
       "title": "AI & Product Operation Specialist (f/h/n)"
-    },
-    "668194f8a33e32bb": {
-      "company": "Super Micro Computer",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Hardware Design Engineer"
     },
     "66a977e74a4062f1": {
       "company": "Zenika",
@@ -12202,12 +12181,6 @@
       "first_seen": "2026-10-26T21:18:57.839615+00:00",
       "title": "New Grad 2027: Associate Software Engineer"
     },
-    "6e0347d53e0a51cd": {
-      "ats_key": "sr:3743990015538268",
-      "company": "AbbVie",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Associate AI Data Scientist 1 - FAiM Team"
-    },
     "6e1f0ee9cce2e431": {
       "ats_key": "gh:8239148",
       "company": "MongoDB",
@@ -12521,11 +12494,6 @@
       "company": "Orano",
       "first_seen": "2026-11-06T18:50:43.167253+00:00",
       "title": "Chef de Projet MOE IT F/H"
-    },
-    "7093571d9ddd325e": {
-      "company": "Rockwell Automation",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Leadership Development Program - Product Engineering & Development"
     },
     "709e619a0a7596b3": {
       "company": "Crédit Agricole",
@@ -13792,11 +13760,6 @@
       "company": "PMG",
       "first_seen": "2026-10-26T21:18:57.839615+00:00",
       "title": "Data Analytics"
-    },
-    "7bcfd9333d3efbdf": {
-      "company": "Super Micro Computer",
-      "first_seen": "2026-09-22T00:34:03.410404+00:00",
-      "title": "System Validation Engineer"
     },
     "7bcfee221dabbe26": {
       "company": "Thales",
@@ -16754,11 +16717,6 @@
       "first_seen": "2026-10-27T13:55:09.451335+00:00",
       "title": "Warranty Assessor & Aftersales Process and IT System Support Consultant"
     },
-    "96a0ed051e35680b": {
-      "company": "Apple",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Firmware Engineer - HID Bluetooth"
-    },
     "96a23f3493348c6b": {
       "company": "Evolucare",
       "first_seen": "2026-11-17T19:35:09.130213+00:00",
@@ -19096,11 +19054,6 @@
       "first_seen": "2026-11-13T04:56:20.202458+00:00",
       "title": "Data Engineer"
     },
-    "aa2e530e5881104b": {
-      "company": "Mass General Brigham",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Data Analyst - TMS"
-    },
     "aa2ef718674ae402": {
       "company": "Salesforce",
       "first_seen": "2026-11-02T19:08:06.208405+00:00",
@@ -19110,11 +19063,6 @@
       "company": "SYXPERIANE",
       "first_seen": "2026-10-12T16:28:51.195793+00:00",
       "title": "Consultant Finance ERP"
-    },
-    "aa42182ea840d609": {
-      "company": "Stryker",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Electrical Design Engineer"
     },
     "aa42b98958787122": {
       "company": "TikTok",
@@ -20639,12 +20587,6 @@
       "company": "The Adecco Group",
       "first_seen": "2026-09-28T18:24:37.036956+00:00",
       "title": "PROCESS ENGINEER H/F"
-    },
-    "b6d9f9528669957a": {
-      "ats_key": "sr:744000150746589",
-      "company": "Intuitive Surgical",
-      "first_seen": "2026-09-22T00:34:03.410404+00:00",
-      "title": "Software Engineer - RISE"
     },
     "b6e64060682916fc": {
       "company": "Snap",
@@ -22731,11 +22673,6 @@
       "first_seen": "2026-11-03T01:58:34.435897+00:00",
       "title": "Software Engineer - Data Fulfillment"
     },
-    "c9624e43949cefa4": {
-      "company": "F5",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Data Analyst 1"
-    },
     "c975356e16e6b69c": {
       "company": "Socomec",
       "first_seen": "2026-10-30T13:48:03.984357+00:00",
@@ -23388,11 +23325,6 @@
       "company": "MACIF",
       "first_seen": "2026-09-22T15:25:00.833736+00:00",
       "title": "Chargé de domaine data - Expertise Data IARD (F/H)"
-    },
-    "cfb7d61b579212f3": {
-      "company": "Gannett Fleming",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Associate Software Developer"
     },
     "cfd44bf10f7d1aed": {
       "company": "Abbott",
@@ -27368,11 +27300,6 @@
       "company": "Licorne Society",
       "first_seen": "2026-10-12T16:28:51.195793+00:00",
       "title": "Data - AI Analyst"
-    },
-    "f4ada6bb5190a881": {
-      "company": "Qualcomm",
-      "first_seen": "2026-09-22T05:49:54.568433+00:00",
-      "title": "Backend Software Engineer - Software Engineering"
     },
     "f4afce8eda947c32": {
       "company": "Algosecure",
