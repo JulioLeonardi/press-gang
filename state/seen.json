@@ -1560,6 +1560,11 @@
       "first_seen": "2026-10-12T16:28:51.195793+00:00",
       "title": "Consultant.e formateur.trice logiciel (F/H)"
     },
+    "0d49a6f9f4d9794e": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "Senior Engineer - Materials Science & Machine Learning"
+    },
     "0d5d7718480a52f6": {
       "ats_key": "gh:5462584008",
       "company": "DBeaver",
@@ -3342,6 +3347,11 @@
       "first_seen": "2026-10-07T22:38:41.262136+00:00",
       "title": "Early Career Validation Engineer - Vehicle Hardware"
     },
+    "1e76269a4fdb8f02": {
+      "company": "CapTech Consulting",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "New Grad 2027: Data Engineering Associate Consultant"
+    },
     "1e7df0d7a876ded6": {
       "company": "ByteDance",
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
@@ -3662,6 +3672,11 @@
       "company": "Scaleway",
       "first_seen": "2026-11-28T03:03:26.542242+00:00",
       "title": "Backend Software Engineer (Python / DevOps)"
+    },
+    "2165a4b15ba1a3cc": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "Postdoctoral Researcher New Grad - Quantum Simulation and AI Research"
     },
     "217a5fe096e14ad9": {
       "company": "Axos Bank",
@@ -4848,6 +4863,11 @@
       "first_seen": "2026-11-06T18:50:43.167253+00:00",
       "title": "Chef de projet IT - H/F"
     },
+    "2af678af223f6ea8": {
+      "company": "Broadcom",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "Physical Design Engineer - ASIC Products Division"
+    },
     "2af6f6fd60baca1b": {
       "company": "Applied Intuition",
       "first_seen": "2026-12-03T16:16:06.723823+00:00",
@@ -5064,6 +5084,11 @@
       "company": "Atos",
       "first_seen": "2026-10-09T16:56:17.185718+00:00",
       "title": "Architecte Java (H/F)"
+    },
+    "2d2481cac7ebc3a0": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "Embedded Software Engineer – Early Career"
     },
     "2d2fd582ba9cfef1": {
       "company": "OVHcloud",
@@ -14860,6 +14885,11 @@
       "first_seen": "2026-11-12T23:10:30.541610+00:00",
       "title": "Software Engineer 1 - Embedded Systems"
     },
+    "86c2355e350ea079": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "Test Infrastructure Software Engineer"
+    },
     "86d2e5d838586e94": {
       "company": "TikTok",
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
@@ -15412,6 +15442,11 @@
       "company": "Wise",
       "first_seen": "2026-12-07T00:54:38.322368+00:00",
       "title": "Fullstack Engineer"
+    },
+    "8abca6043b92f116": {
+      "company": "Intel",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "TD Memory Quality and Reliability Engineer"
     },
     "8ac471a382a3a793": {
       "ats_key": "gh:8306323",
@@ -18197,6 +18232,12 @@
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
       "title": "New Grad 2027: Backend Inference Framework Engineer (AML Inference)"
     },
+    "a46254606ed68d0d": {
+      "ats_key": "gh:8002490003",
+      "company": "Celonis",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "AI Product Engineer (Demo)"
+    },
     "a4638a666ed7d2e0": {
       "company": "Salesforce",
       "first_seen": "2026-10-30T13:48:03.984357+00:00",
@@ -19567,12 +19608,6 @@
       "first_seen": "2026-11-24T23:43:58.201264+00:00",
       "title": "Data Engineer"
     },
-    "afc4b60407812f9b": {
-      "ats_key": "ashby:add58865-8b9f-4cf7-9720-2908ba5f4d80",
-      "company": "Notion",
-      "first_seen": "2026-09-23T01:13:52.648445+00:00",
-      "title": "Software Engineer, Infrastructure, Early Career"
-    },
     "afc8a0b213eb02d3": {
       "company": "Thales",
       "first_seen": "2026-09-26T14:03:24.878236+00:00",
@@ -20776,6 +20811,11 @@
       "first_seen": "2026-11-10T09:11:50.682864+00:00",
       "title": "Engineer 1 - Device/Test - Parametric/Etest"
     },
+    "b9d522960e654279": {
+      "company": "Broadcom",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "Physical Design Engineer"
+    },
     "b9e34a438069be3c": {
       "company": "KLA Corporation",
       "first_seen": "2026-10-04T02:21:37.502125+00:00",
@@ -21459,6 +21499,11 @@
       "company": "Databricks",
       "first_seen": "2026-12-09T06:22:53.332099+00:00",
       "title": "Software Engineer - Backend"
+    },
+    "bfbb87c96873243b": {
+      "company": "Super Micro Computer",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "Software Engineer"
     },
     "bfc121d4fcce9a70": {
       "company": "Adobe",
@@ -27240,12 +27285,6 @@
       "first_seen": "2026-09-30T14:34:52.226311+00:00",
       "title": "Fullstack Software Engineer (x/f/m)"
     },
-    "f5b4bcdbf3bfff99": {
-      "ats_key": "ashby:f7399542-9122-481a-bf64-43bf8093748b",
-      "company": "Notion",
-      "first_seen": "2026-09-23T01:13:52.648445+00:00",
-      "title": "Software Engineer, Fullstack, Early Career"
-    },
     "f5bbc1a3c448e9a3": {
       "company": "Meta",
       "first_seen": "2026-09-24T01:01:52.626179+00:00",
@@ -28018,6 +28057,11 @@
       "company": "Evolucare",
       "first_seen": "2026-11-17T19:35:09.130213+00:00",
       "title": "DevOps (H/F)"
+    },
+    "fe27a1786dd193d9": {
+      "company": "Broadcom",
+      "first_seen": "2026-12-22T05:27:01.667886+00:00",
+      "title": "Physical Design Engineer New Grad - ASIC Products Division"
     },
     "fe30a1f00134b0c6": {
       "company": "MBDA France",
