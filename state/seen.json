@@ -607,11 +607,6 @@
       "first_seen": "2026-10-27T23:27:05.266498+00:00",
       "title": "New Grad 2027: Deep Learning Performance Architect"
     },
-    "0511746cda13599a": {
-      "company": "LexisNexis Risk Solutions",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Software Engineer New Grad"
-    },
     "0513ce3966d148f2": {
       "company": "B-HIVE",
       "first_seen": "2026-11-14T15:30:59.233929+00:00",
@@ -1005,12 +1000,6 @@
       "company": "Micron Technology",
       "first_seen": "2026-11-14T01:15:02.992789+00:00",
       "title": "Design Engineer New Grad"
-    },
-    "08c7b61d5375d9e5": {
-      "ats_key": "gh:8451764002",
-      "company": "Optiver",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Quantitative Researcher Graduate"
     },
     "08c90d46803646e3": {
       "ats_key": "gh:8234549003",
@@ -2328,11 +2317,6 @@
       "company": "Nebius",
       "first_seen": "2026-10-28T16:57:36.917107+00:00",
       "title": "Payroll Systems Specialist"
-    },
-    "149a28243e14605a": {
-      "company": "Humana",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Data Engineer - Platform Innovation and Engineering"
     },
     "14a6219c2258e7f6": {
       "company": "Belvedere Trading",
@@ -6957,11 +6941,6 @@
       "first_seen": "2026-11-04T18:26:01.324600+00:00",
       "title": "Field Robotics Systems Engineer"
     },
-    "3ef3243db89fd420": {
-      "company": "Plaid",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Software Engineer"
-    },
     "3f07ad902c43f959": {
       "company": "Qualcomm",
       "first_seen": "2026-10-21T07:00:34.040888+00:00",
@@ -8707,12 +8686,6 @@
       "company": "Médiamétrie",
       "first_seen": "2026-11-09T18:15:25.588891+00:00",
       "title": "CDI - Architecte IT (F/H)"
-    },
-    "4ecb19ce143d9f63": {
-      "ats_key": "ashby:259988fe-0389-461f-823c-36d81840d465",
-      "company": "Commure",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Software Engineer - Scribe AI"
     },
     "4ed3e2757bddc8fa": {
       "company": "Bpifrance",
@@ -12339,11 +12312,6 @@
       "first_seen": "2026-10-22T16:35:04.687019+00:00",
       "title": "AI Developer"
     },
-    "715e788ed34fcfe6": {
-      "company": "Westinghouse Electric Company",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Computer Science Software Engineer"
-    },
     "7180273f6139d6fe": {
       "ats_key": "gh:7342892",
       "company": "Adyen",
@@ -12687,12 +12655,6 @@
       "company": "Sharp DX (ex Apsia)",
       "first_seen": "2026-10-07T17:12:55.364544+00:00",
       "title": "Consultor(a) en transformación digital ERP Microsoft Dynamics"
-    },
-    "74a3d8d2b906fae0": {
-      "ats_key": "gh:8003259003",
-      "company": "Klaviyo",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "AI Engineer 1"
     },
     "74b0d846f1c0b8a2": {
       "company": "Texas A&M University System",
@@ -15664,11 +15626,6 @@
       "first_seen": "2026-10-20T13:17:51.199312+00:00",
       "title": "Data Full Stack"
     },
-    "8e10cbb1e2ba1ff0": {
-      "company": "Amgen",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Associate AI Engineer - OI&A"
-    },
     "8e1f0fb2f0ec84f0": {
       "company": "NTT DATA",
       "first_seen": "2026-09-30T14:34:52.226311+00:00",
@@ -15927,11 +15884,6 @@
       "company": "LexisNexis Risk Solutions",
       "first_seen": "2026-11-03T22:51:26.824862+00:00",
       "title": "New Grad 2027: Tech Accelerate Program"
-    },
-    "9144ed053c27ab1c": {
-      "company": "State Street",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Junior SIEM Data Engineer"
     },
     "915980340d8e2a2b": {
       "company": "Thales",
@@ -17707,11 +17659,6 @@
       "first_seen": "2026-11-26T01:30:36.620281+00:00",
       "title": "ASIC Verification Engineer - High Speed Interconnect Product"
     },
-    "a1c6f5d1116547dd": {
-      "company": "General Motors",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Software Engineer AV HIL Platform and Services – University Grad"
-    },
     "a1cfd91ced1d34de": {
       "company": "Meritis",
       "first_seen": "2026-11-15T15:17:16.282352+00:00",
@@ -18644,11 +18591,6 @@
       "company": "HPR (Hyannis Port Research)",
       "first_seen": "2026-12-03T16:16:06.723823+00:00",
       "title": "New Grad 2027: FPGA Design & Verification Engineer 1"
-    },
-    "a95eb586acddca59": {
-      "company": "American Express",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Senior Analyst - Data & Analytics - Enterprise Technology Services"
     },
     "a9633e920d6860ee": {
       "company": "Apple",
@@ -22118,11 +22060,6 @@
       "first_seen": "2026-11-26T01:30:36.620281+00:00",
       "title": "Software Engineer, Network Software & Services"
     },
-    "c7b0ace215f9d9ea": {
-      "company": "Fermilab",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Quantum Computing Engineer 1"
-    },
     "c7b2d347aa424574": {
       "company": "NVIDIA",
       "first_seen": "2026-10-18T00:36:40.795645+00:00",
@@ -24629,11 +24566,6 @@
       "first_seen": "2026-11-14T01:15:02.992789+00:00",
       "title": "Software Engineer Graduate - AI Infrastructure Compute"
     },
-    "dee273127e09c7c4": {
-      "company": "American Express",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Data & Analytics Analyst - Enterprise Technology Services"
-    },
     "def060de14583c36": {
       "company": "Thales",
       "first_seen": "2026-11-06T18:50:43.167253+00:00",
@@ -26579,11 +26511,6 @@
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
       "title": "New Grad 2027: Production System Engineer (Server Management)"
     },
-    "f23bdb8ad74f77dc": {
-      "company": "Duke Energy",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "GIS Technologist"
-    },
     "f23c29b1b6ab5fe3": {
       "company": "EDC Engineering Design Consultants",
       "first_seen": "2026-12-21T23:26:05.363832+00:00",
@@ -26763,11 +26690,6 @@
       "company": "Sopra Steria",
       "first_seen": "2026-10-18T14:16:50.953537+00:00",
       "title": "Ingénieur IA Generative & Système Agentic - Digital Factory"
-    },
-    "f3c8dc7dc83e3478": {
-      "company": "Eaton",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Embedded Software Engineer - Research & Development Engineering"
     },
     "f3d20e0eebcb6ed3": {
       "ats_key": "gh:6224843004",
@@ -26969,11 +26891,6 @@
       "company": "Alan",
       "first_seen": "2026-09-30T14:34:52.226311+00:00",
       "title": "Fullstack Software Engineer (x/f/m)"
-    },
-    "f5bbc1a3c448e9a3": {
-      "company": "Meta",
-      "first_seen": "2026-09-24T01:01:52.626179+00:00",
-      "title": "Rotational Product Manager"
     },
     "f5bbc5e546104b43": {
       "company": "L'Atelier",
