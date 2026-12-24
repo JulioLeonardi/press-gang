@@ -294,11 +294,6 @@
       "first_seen": "2026-11-24T23:43:58.201264+00:00",
       "title": "Associate Engineer, Quality Engineering"
     },
-    "02470f041a5edfed": {
-      "company": "Apple",
-      "first_seen": "2026-09-25T05:45:45.681521+00:00",
-      "title": "SoC Physical Design Engineer - PnR"
-    },
     "0247b456658ab5b4": {
       "company": "Micron Technology",
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
@@ -1527,11 +1522,6 @@
       "company": "Varian",
       "first_seen": "2026-11-12T17:53:47.589767+00:00",
       "title": "Software Engineer - DevOps/.NET/Azure"
-    },
-    "0cab7682aaab51c5": {
-      "company": "Apple",
-      "first_seen": "2026-09-25T05:45:45.681521+00:00",
-      "title": "Software Engineer - Applied AI"
     },
     "0cd229aa14afd1b1": {
       "company": "ByteDance",
@@ -5008,6 +4998,11 @@
       "company": "Seagate Technology",
       "first_seen": "2026-12-22T05:27:01.667886+00:00",
       "title": "Embedded Software Engineer – Early Career"
+    },
+    "2d29b53d7456866d": {
+      "company": "Axos Bank",
+      "first_seen": "2026-12-24T09:48:24.671033+00:00",
+      "title": "AI Engineer"
     },
     "2d2fd582ba9cfef1": {
       "company": "OVHcloud",
@@ -11403,6 +11398,11 @@
       "company": "ByteDance",
       "first_seen": "2026-11-01T21:39:19.541506+00:00",
       "title": "New Grad 2027: Backend and Infra Software Engineer (Dev Infra US)"
+    },
+    "69fcea924bbda084": {
+      "company": "Atlassian",
+      "first_seen": "2026-12-24T09:48:24.671033+00:00",
+      "title": "Machine Learning Engineer - 2027 Graduate"
     },
     "69fcf8684da3ca3c": {
       "company": "Linking Talents",
@@ -18942,6 +18942,11 @@
       "first_seen": "2026-11-06T18:50:43.167253+00:00",
       "title": "AI Platform Engineer"
     },
+    "ad57fccee2e258e0": {
+      "company": "Adobe",
+      "first_seen": "2026-12-24T09:48:24.671033+00:00",
+      "title": "Software Engineer New Grad"
+    },
     "ad5ab1b81e16af12": {
       "company": "Salesforce",
       "first_seen": "2026-09-26T14:03:24.878236+00:00",
@@ -20868,6 +20873,11 @@
       "first_seen": "2026-10-13T20:03:04.574066+00:00",
       "title": "Architecte Cloud GCP H/F"
     },
+    "bdcac2c54ba17a4e": {
+      "company": "Emerson Electric",
+      "first_seen": "2026-12-24T09:48:24.671033+00:00",
+      "title": "Software Developer - C#/.NET"
+    },
     "bdf3c5ca356ef9be": {
       "company": "Intel",
       "first_seen": "2026-10-29T20:50:21.131113+00:00",
@@ -21635,6 +21645,11 @@
       "company": "Hewlett Packard Enterprise",
       "first_seen": "2026-10-19T05:41:16.628173+00:00",
       "title": "VLSI Engineer 1"
+    },
+    "c5637c60a22c31cb": {
+      "company": "Adobe",
+      "first_seen": "2026-12-24T09:48:24.671033+00:00",
+      "title": "Machine Learning Engineer New Grad"
     },
     "c56fddd1ed9682b7": {
       "company": "Amazon",
