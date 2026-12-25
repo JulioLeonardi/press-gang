@@ -3027,6 +3027,11 @@
       "first_seen": "2026-10-31T14:59:24.817207+00:00",
       "title": "Développeur Fonctionnel Java Spring Boot"
     },
+    "1baaad852a3d4ff8": {
+      "company": "TikTok",
+      "first_seen": "2026-12-25T02:08:13.191211+00:00",
+      "title": "Research Scientist - Tiktok Recommendation, Nextgen LLM, Global Frontier Tech Recruitment Program, 2027 Start, PhD"
+    },
     "1baec6e9185ddcd3": {
       "company": "State Street",
       "first_seen": "2026-12-04T09:05:22.796883+00:00",
@@ -6545,11 +6550,6 @@
       "first_seen": "2026-10-19T18:58:32.864665+00:00",
       "title": "Ingénieure/Ingénieur Réseau"
     },
-    "3bdc25d7d29a0b9f": {
-      "company": "Applied Materials",
-      "first_seen": "2026-09-25T23:46:55.772009+00:00",
-      "title": "Non-Technical Project/Program Manager New Grad"
-    },
     "3bdcb874ebce0d0c": {
       "company": "Centre National d'Etudes Spatiales (CNES)",
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
@@ -7599,11 +7599,6 @@
       "company": "ByteDance",
       "first_seen": "2026-12-02T13:31:04.094500+00:00",
       "title": "New Grad 2027: Software Engineer (Infrastructure Distributed Storage)"
-    },
-    "4589d6d71ee006e8": {
-      "company": "Abbott",
-      "first_seen": "2026-09-25T23:46:55.772009+00:00",
-      "title": "Software Engineer 1 - Multiple Teams"
     },
     "458dde1c747c9cde": {
       "company": "EDF",
@@ -9676,11 +9671,6 @@
       "first_seen": "2026-10-16T15:10:32.005909+00:00",
       "title": "Développeur Golang - CRM & AI Solutions H/F/N"
     },
-    "5a0dec081bf6601b": {
-      "company": "Snap Finance",
-      "first_seen": "2026-09-25T23:46:55.772009+00:00",
-      "title": "Software Engineer - Applied AI"
-    },
     "5a36f984f9b43142": {
       "company": "OZITEM",
       "first_seen": "2026-09-29T17:34:13.015457+00:00",
@@ -9955,6 +9945,12 @@
       "company": "Les Filles & Les Garçons de la Tech",
       "first_seen": "2026-11-17T19:35:09.130213+00:00",
       "title": "Ingénieur(e) d'affaires IT"
+    },
+    "5d32d8b1c8ab4f59": {
+      "ats_key": "gh:8230417",
+      "company": "GoCardless",
+      "first_seen": "2026-12-25T02:08:13.191211+00:00",
+      "title": "Data Engineer"
     },
     "5d3b20baca23dfe2": {
       "company": "Thales",
@@ -11840,11 +11836,6 @@
       "company": "WeRide",
       "first_seen": "2026-11-13T12:51:49.715485+00:00",
       "title": "Software Engineer New Grad - Algorithm"
-    },
-    "6e2de0deac50a234": {
-      "company": "Charles Schwab",
-      "first_seen": "2026-09-25T23:46:55.772009+00:00",
-      "title": "Associate Software Development Engineer"
     },
     "6e3628730d3b469e": {
       "ats_key": "ashby:db7270c8-3eeb-45aa-b759-b65b9638c4a0",
@@ -14529,11 +14520,6 @@
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
       "title": "AI Engineer Graduate - Client Architecture - 2027 Start"
     },
-    "86d30eb18f1a57ab": {
-      "company": "Micron Technology",
-      "first_seen": "2026-09-25T23:46:55.772009+00:00",
-      "title": "HBM Design Architect New Grad - MS or PhD"
-    },
     "86e0e30504679e2f": {
       "ats_key": "gh:7617831003",
       "company": "Axon",
@@ -15014,11 +15000,6 @@
       "company": "TikTok",
       "first_seen": "2026-11-14T20:23:05.371721+00:00",
       "title": "Graduate Research Scientist - Tiktok Recommendation-Agentic AI"
-    },
-    "8a76faef98ed581d": {
-      "company": "Intel",
-      "first_seen": "2026-09-25T23:46:55.772009+00:00",
-      "title": "Network Systems and Solutions Engineer"
     },
     "8a79b52198cfbf8d": {
       "company": "Accenture France",
@@ -17511,6 +17492,12 @@
       "first_seen": "2026-11-24T14:30:34.874501+00:00",
       "title": "People AI & Automation Specialist"
     },
+    "a273da8919747daa": {
+      "ats_key": "gh:8210486",
+      "company": "GoCardless",
+      "first_seen": "2026-12-25T02:08:13.191211+00:00",
+      "title": "Data Engineer"
+    },
     "a28095da1b3e789c": {
       "ats_key": "gh:8402079002",
       "company": "Optiver",
@@ -18521,11 +18508,6 @@
       "first_seen": "2026-10-04T15:07:17.071664+00:00",
       "title": "Physical Design Engineer - ASICS Engineering"
     },
-    "aa75f2311673f547": {
-      "company": "Nasdaq",
-      "first_seen": "2026-09-25T23:46:55.772009+00:00",
-      "title": "Data Analyst - Surveillance"
-    },
     "aa82d69ba6cdf421": {
       "company": "SambaNova",
       "first_seen": "2026-11-10T17:27:21.086462+00:00",
@@ -19218,11 +19200,6 @@
       "company": "Apple",
       "first_seen": "2026-12-12T11:41:30.132559+00:00",
       "title": "Wireless SOC Design Verification Engineer"
-    },
-    "b0f8187bff679dec": {
-      "company": "American Electric Power",
-      "first_seen": "2026-09-25T23:46:55.772009+00:00",
-      "title": "Asset Analyst - TFS"
     },
     "b0fb1c8c678dd893": {
       "company": "NTT DATA",
@@ -20208,6 +20185,12 @@
       "first_seen": "2026-10-28T16:57:36.917107+00:00",
       "title": "AI Engineer"
     },
+    "b97fd4e77d6e4d19": {
+      "ats_key": "gh:4688690006",
+      "company": "Neo4j",
+      "first_seen": "2026-12-25T02:08:13.191211+00:00",
+      "title": "Software Engineer - Kubernetes & Go"
+    },
     "b98070e100c05ce6": {
       "company": "SIEMENS FRANCE HOLDING",
       "first_seen": "2026-09-28T18:24:37.036956+00:00",
@@ -20610,6 +20593,11 @@
       "company": "Société Générale",
       "first_seen": "2026-11-05T16:05:32.944172+00:00",
       "title": "V.I.E. Technical Software Developer"
+    },
+    "bca73b105ffea688": {
+      "company": "TOHMO",
+      "first_seen": "2026-12-25T02:08:13.191211+00:00",
+      "title": "CDI - Software Engineer - Salesforce/Apex - H/F"
     },
     "bcb8227da4956185": {
       "company": "TikTok",
@@ -22238,6 +22226,11 @@
       "company": "Civils de la Défense - Ministère des Armées et des Anciens combattants",
       "first_seen": "2026-11-16T17:53:32.824424+00:00",
       "title": "CEAC - Ingénieur Data Confirmé"
+    },
+    "cbc9c02a5d5d158c": {
+      "company": "NTT DATA",
+      "first_seen": "2026-12-25T02:08:13.191211+00:00",
+      "title": "MS Engineer (L1)"
     },
     "cbca01717e5f5346": {
       "company": "Citi",
