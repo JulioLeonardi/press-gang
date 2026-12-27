@@ -424,6 +424,12 @@
       "first_seen": "2026-10-27T13:55:09.451335+00:00",
       "title": "Développeur(euse) Front-End H/F"
     },
+    "03bc16e2cb789645": {
+      "ats_key": "ashby:727111d2-85bf-4e93-bbce-7eb13d815252",
+      "company": "Alan",
+      "first_seen": "2026-12-27T23:28:13.698083+00:00",
+      "title": "Data Engineer"
+    },
     "03dc92403fb36539": {
       "company": "NTT DATA",
       "first_seen": "2026-12-22T20:11:25.879276+00:00",
@@ -4239,6 +4245,12 @@
       "company": "Nebius",
       "first_seen": "2026-12-08T09:42:56.251761+00:00",
       "title": "Application Integration Developer"
+    },
+    "26da5b9b04c3387a": {
+      "ats_key": "lever:186b763a-2a61-4563-8813-ff6b40c9c8a7",
+      "company": "Spotify",
+      "first_seen": "2026-12-27T23:28:13.698083+00:00",
+      "title": "Backend Engineer - Data Platform"
     },
     "26eec4d771669c1c": {
       "company": "AXA Climate",
@@ -18369,6 +18381,12 @@
       "first_seen": "2026-11-22T23:11:15.294095+00:00",
       "title": "Digital & IT Leadership Development Program Associate - Predictive Data Science"
     },
+    "ab6b01a87f0a226a": {
+      "ats_key": "personio:2814782",
+      "company": "Imfusion",
+      "first_seen": "2026-12-27T23:28:13.698083+00:00",
+      "title": "C++ Software Engineer – Real-Time Imaging"
+    },
     "ab93f1bd98a78196": {
       "company": "Dell Technologies",
       "first_seen": "2026-10-25T14:46:21.130176+00:00",
@@ -23198,6 +23216,12 @@
       "company": "ServiceNow",
       "first_seen": "2026-10-16T15:10:32.005909+00:00",
       "title": "Partner Solution Engineer"
+    },
+    "d8e201ac1e4739b2": {
+      "ats_key": "gh:4840884101",
+      "company": "Navvis",
+      "first_seen": "2026-12-27T23:28:13.698083+00:00",
+      "title": "Software Engineer SLAM (F/M/D)"
     },
     "d8ee0e36afb6af4b": {
       "company": "Emerson Electric",
