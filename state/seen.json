@@ -730,11 +730,6 @@
       "first_seen": "2026-11-17T19:35:09.130213+00:00",
       "title": "Ingénieur DevOps H/F"
     },
-    "06144aa852c8606b": {
-      "company": "Goldman Sachs",
-      "first_seen": "2026-09-29T04:04:22.199104+00:00",
-      "title": "Product Manager Analyst - Transaction Banking - API"
-    },
     "0622ed4a7c92284b": {
       "ats_key": "gh:4918986101",
       "company": "Nebius",
@@ -1262,6 +1257,11 @@
       "company": "ByteDance",
       "first_seen": "2026-12-04T18:40:32.119057+00:00",
       "title": "Algorithm Application Scientist - Large Model Applications - Global Frontier Tech Recruitment Program"
+    },
+    "0a7e9ac6c995e370": {
+      "company": "Great American Insurance Group",
+      "first_seen": "2026-12-28T04:39:48.722813+00:00",
+      "title": "New Grad 2027: Associate Data Scientist"
     },
     "0a83ed302a2f4645": {
       "company": "Lam Research",
@@ -4302,12 +4302,6 @@
       "first_seen": "2026-10-27T13:55:09.451335+00:00",
       "title": "Release Train Engineer (F/H/X)"
     },
-    "274102e09d9a0706": {
-      "ats_key": "gh:7989831003",
-      "company": "Celonis",
-      "first_seen": "2026-09-28T23:40:36.707604+00:00",
-      "title": "Associate Competitive Value Engineer"
-    },
     "27641484d092f577": {
       "ats_key": "ashby:a518f2cd-e0c7-4105-9004-d7971f7b1daf",
       "company": "Modal Labs",
@@ -4379,11 +4373,6 @@
       "company": "ClearSpace",
       "first_seen": "2026-12-24T16:59:34.247128+00:00",
       "title": "Associate Electrical System Engineer"
-    },
-    "27ee286c1b56e685": {
-      "company": "Google",
-      "first_seen": "2026-09-29T04:04:22.199104+00:00",
-      "title": "New Grad 2026: Software Engineer"
     },
     "27f0e676e8d015a6": {
       "company": "Qualcomm",
@@ -5660,6 +5649,11 @@
       "first_seen": "2026-10-26T21:18:57.839615+00:00",
       "title": "Software Engineer"
     },
+    "344f276b5458219c": {
+      "company": "Toyota Automated Logistics",
+      "first_seen": "2026-12-28T04:39:48.722813+00:00",
+      "title": "Software Developer"
+    },
     "345eeb1bd9f48fb4": {
       "company": "NTT DATA",
       "first_seen": "2026-10-08T17:11:13.730521+00:00",
@@ -6254,11 +6248,6 @@
       "company": "Microsoft",
       "first_seen": "2026-11-03T01:58:34.435897+00:00",
       "title": "Software Engineer IC2"
-    },
-    "39b4afc17f1e3a5d": {
-      "company": "Honeywell",
-      "first_seen": "2026-09-29T04:04:22.199104+00:00",
-      "title": "Software Engineer I"
     },
     "39c6faa0d6e535ad": {
       "company": "KLA",
@@ -11457,11 +11446,6 @@
       "company": "Salesforce",
       "first_seen": "2026-10-08T17:11:13.730521+00:00",
       "title": "Commercial Graduate Rotation Program - Solution Engineering Path - BNL Dutch Speaking Market"
-    },
-    "6bd5b4258eb6ee40": {
-      "company": "McDonald's",
-      "first_seen": "2026-09-29T04:04:22.199104+00:00",
-      "title": "Software Engineer 1"
     },
     "6be16fbd51ffe0f8": {
       "company": "TikTok",
@@ -22719,11 +22703,6 @@
       "company": "Capgemini",
       "first_seen": "2026-11-09T18:15:25.588891+00:00",
       "title": "Responsable technique Java"
-    },
-    "d47ffe7e36298a79": {
-      "company": "Comcast",
-      "first_seen": "2026-09-29T04:04:22.199104+00:00",
-      "title": "Software Engineer 1"
     },
     "d481c289a7522216": {
       "ats_key": "sr:744000153713179",
