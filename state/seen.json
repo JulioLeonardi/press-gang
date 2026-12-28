@@ -6249,6 +6249,11 @@
       "first_seen": "2026-11-03T01:58:34.435897+00:00",
       "title": "Software Engineer IC2"
     },
+    "39b4afc17f1e3a5d": {
+      "company": "Honeywell",
+      "first_seen": "2026-12-28T13:52:52.060776+00:00",
+      "title": "Software Engineer I"
+    },
     "39c6faa0d6e535ad": {
       "company": "KLA",
       "first_seen": "2026-10-04T02:21:37.502125+00:00",
@@ -23313,11 +23318,6 @@
       "company": "Marvell",
       "first_seen": "2026-11-15T00:42:41.742372+00:00",
       "title": "Accelerated Computing Solutions Analyst – Early Career"
-    },
-    "d9dbdc0df6c98e73": {
-      "company": "Qualcomm",
-      "first_seen": "2026-09-29T11:03:12.818057+00:00",
-      "title": "Processor ASIC RTL Design Engineer - ASICS Engineering"
     },
     "d9e3c2c97ff8bfbb": {
       "company": "Veeva Systems",
