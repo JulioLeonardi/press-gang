@@ -5250,11 +5250,6 @@
       "first_seen": "2026-10-29T15:05:02.806317+00:00",
       "title": "Développeuse / Développeur Fullstack (Java / React)"
     },
-    "30c17a2e53f2c9c9": {
-      "company": "Applied Materials",
-      "first_seen": "2026-09-30T07:54:47.210563+00:00",
-      "title": "Physicist/Scientist: FEP chamber Optics engineer"
-    },
     "30cd8923026f9461": {
       "company": "Socomec",
       "first_seen": "2026-10-12T16:28:51.195793+00:00",
@@ -6181,12 +6176,6 @@
       "company": "Webnet",
       "first_seen": "2026-10-16T15:10:32.005909+00:00",
       "title": "Développeur Java H/F"
-    },
-    "3948400b738dab0c": {
-      "ats_key": "gh:8242377",
-      "company": "N26",
-      "first_seen": "2026-09-30T07:54:47.210563+00:00",
-      "title": "Data Analyst - Anti Financial Crime"
     },
     "394a061db9a91617": {
       "company": "Adobe",
@@ -7848,6 +7837,12 @@
       "first_seen": "2026-11-08T15:45:38.431706+00:00",
       "title": "Chef-fe de projet SAP industry Domaine Planification / Approvisionnement F/H"
     },
+    "491c067d33e7a5bd": {
+      "ats_key": "gh:4402649009",
+      "company": "Anthropic",
+      "first_seen": "2026-12-29T14:30:00.304924+00:00",
+      "title": "Claude Corps"
+    },
     "493b6ed081c2122f": {
       "company": "GlobalFoundries",
       "first_seen": "2026-10-22T00:25:06.751532+00:00",
@@ -8540,11 +8535,6 @@
       "company": "Further",
       "first_seen": "2026-11-21T07:56:52.070997+00:00",
       "title": "New Grad 2027: Analytics Developer"
-    },
-    "50063cd73dccccf0": {
-      "company": "GlobalFoundries",
-      "first_seen": "2026-09-30T07:54:47.210563+00:00",
-      "title": "Device Compact Modeling Engineer"
     },
     "50179e0c69c7300e": {
       "company": "Globus Medical",
@@ -12663,6 +12653,11 @@
       "first_seen": "2026-12-04T18:40:32.119057+00:00",
       "title": "Software Developer  Java/ Node.JS (Web Development Team)"
     },
+    "77d006d50f2de290": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-29T14:30:00.304924+00:00",
+      "title": "Applied Machine Learning Engineer - AI for VLSI Design"
+    },
     "77dd2c40147f4abd": {
       "company": "Micron Technology",
       "first_seen": "2026-11-12T23:10:30.541610+00:00",
@@ -15001,11 +14996,6 @@
       "company": "Qualcomm",
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
       "title": "Memory and Cache Controller Design Engineer, ASIC Engineering (Master's)"
-    },
-    "8d1c4bdde86dc11b": {
-      "company": "NVIDIA",
-      "first_seen": "2026-09-30T07:54:47.210563+00:00",
-      "title": "Software Engineer New Grad - DGX Cloud AI Infrastructure"
     },
     "8d2cae92d1f68378": {
       "company": "Panasonic Holdings",
@@ -18449,6 +18439,11 @@
       "first_seen": "2026-11-17T19:35:09.130213+00:00",
       "title": "Consultant Data Analyst [H/F - Luxe/Retail - PARIS]"
     },
+    "ad28ffa347f6c06e": {
+      "company": "Visa",
+      "first_seen": "2026-12-29T14:30:00.304924+00:00",
+      "title": "Data Engineer"
+    },
     "ad2a191257f52bdf": {
       "company": "Atos",
       "first_seen": "2026-11-08T15:45:38.431706+00:00",
@@ -19739,11 +19734,6 @@
       "company": "Witco",
       "first_seen": "2026-10-27T13:55:09.451335+00:00",
       "title": "Presales Engineer"
-    },
-    "b8e61addb71dca88": {
-      "company": "Applied Materials",
-      "first_seen": "2026-09-30T07:54:47.210563+00:00",
-      "title": "System Engineer New Grad - Material Characterization"
     },
     "b8f02bfd2caef266": {
       "company": "ASI",
@@ -24580,6 +24570,11 @@
       "company": "Garmin",
       "first_seen": "2026-10-14T11:07:42.548841+00:00",
       "title": "EMC Engineer 1"
+    },
+    "e6e85bb7a4219d8c": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-29T14:30:00.304924+00:00",
+      "title": "Research Scientist - Fundamental Generative AI"
     },
     "e7032eca12e65d5c": {
       "company": "Atos",
