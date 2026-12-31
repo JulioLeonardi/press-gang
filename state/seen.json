@@ -3976,11 +3976,6 @@
       "first_seen": "2026-11-02T08:50:21.851278+00:00",
       "title": "Software Engineer 2 – Early Career"
     },
-    "2539ce0b12ef9399": {
-      "company": "Apple",
-      "first_seen": "2026-10-02T01:58:24.224458+00:00",
-      "title": "Signal and Power Integrity Engineer - Signal Integrity/Power Integrity"
-    },
     "2547d1a8bb0e10f4": {
       "company": "Garmin",
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
@@ -5450,12 +5445,6 @@
       "company": "Fannie Mae",
       "first_seen": "2026-10-10T01:29:41.870674+00:00",
       "title": "Business Intelligence & AI Solutions Analyst - Single Family"
-    },
-    "33a596cafa090a8b": {
-      "ats_key": "gh:8140389",
-      "company": "Pinterest",
-      "first_seen": "2026-10-02T01:58:24.224458+00:00",
-      "title": "Master's University Graduate Data Scientist"
     },
     "33b5b0d17aa57a53": {
       "company": "Apple",
@@ -7146,12 +7135,6 @@
       "first_seen": "2026-10-22T16:35:04.687019+00:00",
       "title": "Project Engineer - EV infrastructure (H/F)"
     },
-    "43f2631d145f6d07": {
-      "ats_key": "gh:8157351",
-      "company": "Pinterest",
-      "first_seen": "2026-10-02T01:58:24.224458+00:00",
-      "title": "Data Scientist New Grad"
-    },
     "43fa4fbb8b36bd55": {
       "ats_key": "lever:29743337-41c5-400a-9169-f832b7e51d25",
       "company": "360Learning",
@@ -7792,12 +7775,6 @@
       "company": "ByteDance",
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
       "title": "New Grad 2027: Software Engineer (Data-Infrastructure-Network-Application Network-Global Traffic Architecture)"
-    },
-    "4a0b6d74866dd815": {
-      "ats_key": "gh:7838591",
-      "company": "Pinterest",
-      "first_seen": "2026-10-02T01:58:24.224458+00:00",
-      "title": "University Grad Software Engineer"
     },
     "4a26530899968cdc": {
       "ats_key": "gh:8286403",
@@ -8551,6 +8528,11 @@
       "company": "Neo4j",
       "first_seen": "2026-12-25T22:27:25.039382+00:00",
       "title": "Software Engineer – Product Analytics Platform"
+    },
+    "51f20136c6fcacb6": {
+      "company": "NXP Semiconductors",
+      "first_seen": "2026-12-31T07:39:37.266685+00:00",
+      "title": "Entry Level NVM Reliability Lab Engineer"
     },
     "521e13158e805a1e": {
       "company": "TikTok",
@@ -10160,11 +10142,6 @@
       "company": "Taktile",
       "first_seen": "2026-11-24T14:30:34.874501+00:00",
       "title": "Forward Deployed Engineer (Ops)"
-    },
-    "61f9e9fc433b7223": {
-      "company": "Qualcomm",
-      "first_seen": "2026-10-02T01:58:24.224458+00:00",
-      "title": "Pre-Silicon Validation Engineer - ASICS Engineering"
     },
     "620b26f15256f997": {
       "company": "Swan",
@@ -13613,11 +13590,6 @@
       "company": "Chevron Corporation",
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
       "title": "Information Technology Engineer - Software Engineer"
-    },
-    "8305f78f77f8d927": {
-      "company": "Amazon",
-      "first_seen": "2026-10-02T01:58:24.224458+00:00",
-      "title": "Software Development Engineer - Robotics"
     },
     "83143d89c7b80c4b": {
       "company": "Thales",
