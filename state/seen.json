@@ -9148,6 +9148,11 @@
       "first_seen": "2026-12-16T13:56:43.583636+00:00",
       "title": "Programista .Net - Regular - Banking"
     },
+    "57c6c4990b86e427": {
+      "company": "Visa",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "Software Engineer"
+    },
     "57d8d583ad0db758": {
       "company": "La Sécurité Sociale",
       "first_seen": "2026-10-19T18:58:32.864665+00:00",
@@ -9208,6 +9213,12 @@
       "company": "Chewy",
       "first_seen": "2026-12-01T15:33:49.856325+00:00",
       "title": "Software Engineer 2"
+    },
+    "58a33a06616b163b": {
+      "ats_key": "lever:5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489",
+      "company": "RWS",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "AI Data Specialist - Maltese"
     },
     "58a9470904066363": {
       "company": "Qualcomm",
@@ -10088,6 +10099,11 @@
       "company": "NVIDIA",
       "first_seen": "2026-10-31T01:58:31.118827+00:00",
       "title": "ASIC Design Engineer"
+    },
+    "61608cbb5e0340b3": {
+      "company": "NTT DATA",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "Cybersecurity Software Engineer"
     },
     "617e0323727bb053": {
       "company": "TikTok",
@@ -12131,6 +12147,11 @@
       "company": "ByteDance",
       "first_seen": "2026-11-14T01:15:02.992789+00:00",
       "title": "Test Software Engineer Graduate - Research and Development Middle Platform"
+    },
+    "7579281c09a94ae5": {
+      "company": "Tesla",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "Systems Engineer - Energy Service Tooling"
     },
     "757c0c6c3c156254": {
       "company": "KPMG France",
@@ -14515,6 +14536,12 @@
       "first_seen": "2026-11-01T17:35:50.727524+00:00",
       "title": "New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform"
     },
+    "8b26a84b1abf72f6": {
+      "ats_key": "gh:4739198005",
+      "company": "Momence",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "Full-stack Engineer (React/Node)"
+    },
     "8b34e26726f0d60a": {
       "company": "Marsh",
       "first_seen": "2026-10-29T01:30:15.294107+00:00",
@@ -15470,6 +15497,11 @@
       "company": "Kyndryl",
       "first_seen": "2026-11-10T01:51:49.864495+00:00",
       "title": "Associate Data Engineer"
+    },
+    "95ad10c2b53b45fe": {
+      "company": "Sogelink",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "AI Engineer – NLP & Agentic AI (LLMs)"
     },
     "95dc7e7fa2f50be9": {
       "ats_key": "sr:744000161156269",
@@ -23426,6 +23458,12 @@
       "first_seen": "2026-10-09T16:56:17.185718+00:00",
       "title": "Software Development Engineer"
     },
+    "dfe35038df23ecb8": {
+      "ats_key": "sr:744000152732339",
+      "company": "ServiceNow",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "Partner Solution Engineer – EMEA Central"
+    },
     "dfe5e4ff0b85b586": {
       "company": "ByteDance",
       "first_seen": "2026-11-15T00:42:41.742372+00:00",
@@ -23446,6 +23484,12 @@
       "company": "KLA",
       "first_seen": "2026-10-26T16:27:12.253470+00:00",
       "title": "Software Engineer - Embedded Software/Firmware Development - Embedded Image Processing (Master's)"
+    },
+    "e021cf81e82e4610": {
+      "ats_key": "gh:4973996101",
+      "company": "IONOS",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "Cyber Security Engineer - Infrastructure & AI Platform Security (w/m/d)"
     },
     "e02453143dceedcd": {
       "company": "Fortinet",
@@ -26253,6 +26297,12 @@
       "first_seen": "2026-10-26T21:18:57.839615+00:00",
       "title": "AI and Machine Learning Engineering"
     },
+    "fef2c9ad8f40a19e": {
+      "ats_key": "lever:ccac738a-7f68-4f12-a81e-28aed72de110",
+      "company": "Veepee",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "SRE  - W/M/X"
+    },
     "fef4e70dbe9c8645": {
       "company": "Thorlabs",
       "first_seen": "2026-12-08T21:42:53.105045+00:00",
@@ -26334,6 +26384,12 @@
       "company": "Roblox",
       "first_seen": "2026-12-16T02:46:58.188645+00:00",
       "title": "Frontend Software Engineer – Early Career"
+    },
+    "ff68ce4699206809": {
+      "ats_key": "gh:4990795101",
+      "company": "IONOS",
+      "first_seen": "2026-12-31T00:18:00.001253+00:00",
+      "title": "Cyber Security Engineer — Infrastructure & AI Platform Security (w/m/d)"
     },
     "ff6eac161a48e515": {
       "company": "Plateforme des Données de Santé / Health Data Hub",
