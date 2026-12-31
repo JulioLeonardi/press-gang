@@ -687,6 +687,12 @@
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
       "title": "Graduate Software Engineer - Transaction Platform"
     },
+    "05cfc2405e57be49": {
+      "ats_key": "personio:2117264",
+      "company": "Gauss",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Design & Analysis Engineer"
+    },
     "05d379ebeca094b9": {
       "ats_key": "gh:4699951006",
       "company": "Neo4j",
@@ -1164,6 +1170,11 @@
       "first_seen": "2026-11-03T17:29:53.993274+00:00",
       "title": "Software Engineer (Early Talent)"
     },
+    "09e709bc6c9953cd": {
+      "company": "Amazon",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Cloud Hardware Development Engineer – Early Career"
+    },
     "09e994327403be6c": {
       "company": "Charles River Associates (CRA)",
       "first_seen": "2026-10-28T03:52:08.186227+00:00",
@@ -1583,6 +1594,12 @@
       "company": "Nebius",
       "first_seen": "2026-12-17T20:55:55.152654+00:00",
       "title": "Forward Deployed Engineer, Physical AI Infrastructure"
+    },
+    "0dad084a4d643582": {
+      "ats_key": "personio:2119881",
+      "company": "Gauss",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Nuclear Safety Engineer"
     },
     "0dadf1171e1410f0": {
       "ats_key": "personio:2805180",
@@ -3558,6 +3575,12 @@
       "company": "TikTok",
       "first_seen": "2026-11-13T20:17:45.401430+00:00",
       "title": "Backend Software Engineer Graduate - Global E-commerce"
+    },
+    "21ee487f04029ea8": {
+      "ats_key": "gh:4995343101",
+      "company": "Helsing",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Systems Engineer - Weapon Integration"
     },
     "21f35dbd8b5c78c8": {
       "company": "Capgemini",
@@ -7135,6 +7158,12 @@
       "first_seen": "2026-10-12T16:28:51.195793+00:00",
       "title": "Développeur PHP H/F"
     },
+    "445a51315f7a5349": {
+      "ats_key": "gh:4743310101",
+      "company": "Helsing",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Flight Control Systems Engineer"
+    },
     "4462086a1b411ea7": {
       "company": "Analog Devices",
       "first_seen": "2026-12-23T21:02:18.872847+00:00",
@@ -8315,6 +8344,12 @@
       "first_seen": "2026-11-14T08:32:37.862694+00:00",
       "title": "Associate Software Engineer"
     },
+    "50244abc9dd0ea13": {
+      "ats_key": "personio:2824679",
+      "company": "Gauss",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Remote Maintenance Engineer"
+    },
     "502d435c5ce9a4a5": {
       "company": "ByteDance",
       "first_seen": "2026-11-13T04:56:20.202458+00:00",
@@ -8967,6 +9002,11 @@
       "company": "Euro Protection Surveillance",
       "first_seen": "2026-10-09T16:56:17.185718+00:00",
       "title": "DEVELOPPEUR JAVA (F/H)"
+    },
+    "57305b4e744bedee": {
+      "company": "Aldoria",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Space Situational Awareness (SSA) Engineer"
     },
     "5736da2d9bed41aa": {
       "ats_key": "lever:49900d1b-1074-4372-82b0-a5f33c038a8c",
@@ -13109,6 +13149,12 @@
       "first_seen": "2026-11-12T23:10:30.541610+00:00",
       "title": "C++ Software Engineer"
     },
+    "7f704a8eb86080ba": {
+      "ats_key": "gh:4788889101",
+      "company": "IONOS",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Produktmanager (w/m/d) Public Cloud"
+    },
     "7f80bf738a705bb9": {
       "ats_key": "gh:4839745101",
       "company": "Helsing",
@@ -13281,6 +13327,12 @@
       "company": "NVIDIA",
       "first_seen": "2026-10-31T01:58:31.118827+00:00",
       "title": "Applied Machine Learning Engineer, AI for VLSI Design (Master's)"
+    },
+    "815432a4f159f5b3": {
+      "ats_key": "gh:4995452101",
+      "company": "Helsing",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Flight Dynamics Modelling Engineer"
     },
     "815d986dd970fb67": {
       "company": "Groupe SII",
@@ -13567,6 +13619,12 @@
       "first_seen": "2026-11-25T06:52:49.999329+00:00",
       "title": "Applied AI Engineer, Enterprise"
     },
+    "840f3758447896b5": {
+      "ats_key": "personio:2467238",
+      "company": "Gauss",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Systems Engineer"
+    },
     "84173ed293e16221": {
       "company": "Thales",
       "first_seen": "2026-10-16T15:10:32.005909+00:00",
@@ -13726,6 +13784,12 @@
       "company": "ArianeGroup",
       "first_seen": "2026-11-16T17:53:32.824424+00:00",
       "title": "Product Data Analyst (m/w/d)"
+    },
+    "85f2cc60ab81fa5a": {
+      "ats_key": "gh:4995384101",
+      "company": "Helsing",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Systems Engineer - Low Observability Testing"
     },
     "85f6633b2f375497": {
       "company": "AMD",
@@ -15705,6 +15769,12 @@
       "first_seen": "2026-11-24T03:46:12.054350+00:00",
       "title": "Data Scientist"
     },
+    "99b1d4765d08b459": {
+      "ats_key": "gh:4718351006",
+      "company": "Neo4j",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Full-stack Software Engineer - Graph Engine"
+    },
     "99b4782aa76871e9": {
       "company": "TD SYNNEX",
       "first_seen": "2026-10-19T18:58:32.864665+00:00",
@@ -16224,6 +16294,12 @@
       "company": "United Airlines",
       "first_seen": "2026-11-26T01:30:36.620281+00:00",
       "title": "Associate Analyst - Operations Performance & Analytics"
+    },
+    "9db270c1b7d3168f": {
+      "ats_key": "gh:4995372101",
+      "company": "Helsing",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Systems Engineer - Armament Control System Testing"
     },
     "9dc7486853935465": {
       "company": "Capgemini",
@@ -19217,6 +19293,11 @@
       "first_seen": "2026-10-28T16:57:36.917107+00:00",
       "title": "AI Engineer"
     },
+    "b97541eb58c2ddc7": {
+      "company": "TikTok",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Product Manager - AI Agents & Creator Matchmaking"
+    },
     "b97fd4e77d6e4d19": {
       "ats_key": "gh:4688690006",
       "company": "Neo4j",
@@ -20561,6 +20642,12 @@
       "first_seen": "2026-11-20T09:37:15.746317+00:00",
       "title": "Product Engineer - Product Development"
     },
+    "c64317bfb5046d8f": {
+      "ats_key": "gh:8343751002",
+      "company": "SumUp",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Software Engineer Java - Payouts Platform"
+    },
     "c6514bac2ca8bcf4": {
       "ats_key": "gh:8239661",
       "company": "Adyen",
@@ -21690,6 +21777,11 @@
       "first_seen": "2026-12-03T16:16:06.723823+00:00",
       "title": "CAD Automation and Mixed-Signal Simulation Engineer"
     },
+    "d131c802003691c4": {
+      "company": "Amazon",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC"
+    },
     "d1568f23bfafcfb8": {
       "ats_key": "ashby:f84cd55e-4986-4eea-b445-aefa4ce1abe0",
       "company": "Lucis",
@@ -22268,6 +22360,12 @@
       "company": "Synopsys",
       "first_seen": "2026-11-10T09:11:50.682864+00:00",
       "title": "R&D Engineering - Engineer"
+    },
+    "d743e3f4edeca032": {
+      "ats_key": "gh:4995351101",
+      "company": "Helsing",
+      "first_seen": "2026-12-31T21:44:20.769345+00:00",
+      "title": "Systems Engineer - Armament Control System"
     },
     "d7459d6d71f4163b": {
       "company": "Thales",
